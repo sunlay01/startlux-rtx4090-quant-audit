@@ -1,0 +1,24 @@
+diff --git a/startlux_prism/kernels/w8a8.py b/startlux_prism/kernels/w8a8.py
+index 7933f3d..c1e1224 100644
+--- a/startlux_prism/kernels/w8a8.py
++++ b/startlux_prism/kernels/w8a8.py
+@@ -220,6 +220,10 @@ def gemm(a, a_s, w, w_s, out, n_rows, gk, epi=0, outs=None, cfg=None, slots=None
+             return None
+     c = cfg or pick(M, N, K, epi)
+     BM, BN, BK, GM, warps, stages = c[:6]
++    # Ada (sm_89, RTX 4090) has 101,376 B max shared memory per SM; cap Triton pipeline stages
++    # so 64x128x64 (stages=4 -> 103,424 B) does not trigger OutOfResources on sm_89.
++    if stages >= 4 and torch.cuda.get_device_capability(a.device) == (8, 9):
++        stages = 3
+     split = c[6] if len(c) > 6 else 1
+     if split > 1 and (epi != 1 or gk != K or (K // split) % BK or not NONDETERMINISTIC):
+         split = 1
+@@ -254,6 +258,8 @@ def gemm_i32(a, a_s, w, w_s, slots, n_rows, max_split=4, pdl=False):
+                           mode="defer", slots=slots, pdl=pdl, i32=True)
+         return split
+     BM, BN, BK, GM, warps, stages = pick(M, N, K, 0)[:6]
++    if stages >= 4 and torch.cuda.get_device_capability(a.device) == (8, 9):
++        stages = 3
+     out = slots[0]
+     _w8a8_kernel[(triton.cdiv(M, BM) * triton.cdiv(N, BN), 1)](a, a_s, w, w_s, out, w_s, n_rows, M, N, K,
+                                                                out.stride(0), GK=K, BM=BM, BN=BN, BK=BK, GROUP_M=GM,

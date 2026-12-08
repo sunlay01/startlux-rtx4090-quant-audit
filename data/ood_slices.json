@@ -1,0 +1,166 @@
+{
+  "id_to_slice": {
+    "id_ticket_00": "ID_standard",
+    "id_ticket_01": "ID_standard",
+    "id_ticket_02": "ID_standard",
+    "id_ticket_03": "ID_standard",
+    "id_ticket_04": "ID_standard",
+    "id_ticket_05": "ID_standard",
+    "id_ticket_06": "ID_standard",
+    "id_ticket_07": "ID_standard",
+    "id_ticket_08": "ID_standard",
+    "id_ticket_09": "ID_standard",
+    "id_review_00": "ID_standard",
+    "id_review_01": "ID_standard",
+    "id_review_02": "ID_standard",
+    "id_review_03": "ID_standard",
+    "id_review_04": "ID_standard",
+    "id_review_05": "ID_standard",
+    "id_review_06": "ID_standard",
+    "id_review_07": "ID_standard",
+    "id_review_08": "ID_standard",
+    "id_review_09": "ID_standard",
+    "id_shop_00": "ID_standard",
+    "id_shop_01": "ID_standard",
+    "id_shop_02": "ID_standard",
+    "id_shop_03": "ID_standard",
+    "id_shop_04": "ID_standard",
+    "id_shop_05": "ID_standard",
+    "id_shop_06": "ID_standard",
+    "id_shop_07": "ID_standard",
+    "id_shop_08": "ID_standard",
+    "id_shop_09": "ID_standard",
+    "cp_00_a": "OOD_contrast_pair",
+    "cp_00_b": "OOD_contrast_pair",
+    "cp_01_a": "OOD_contrast_pair",
+    "cp_01_b": "OOD_contrast_pair",
+    "cp_02_a": "OOD_contrast_pair",
+    "cp_02_b": "OOD_contrast_pair",
+    "cp_03_a": "OOD_contrast_pair",
+    "cp_03_b": "OOD_contrast_pair",
+    "cp_04_a": "OOD_contrast_pair",
+    "cp_04_b": "OOD_contrast_pair",
+    "cp_05_a": "OOD_contrast_pair",
+    "cp_05_b": "OOD_contrast_pair",
+    "cp_06_a": "OOD_contrast_pair",
+    "cp_06_b": "OOD_contrast_pair",
+    "cp_07_a": "OOD_contrast_pair",
+    "cp_07_b": "OOD_contrast_pair",
+    "cp_08_a": "OOD_contrast_pair",
+    "cp_08_b": "OOD_contrast_pair",
+    "cp_09_a": "OOD_contrast_pair",
+    "cp_09_b": "OOD_contrast_pair",
+    "cp_10_a": "OOD_contrast_pair",
+    "cp_10_b": "OOD_contrast_pair",
+    "cp_11_a": "OOD_contrast_pair",
+    "cp_11_b": "OOD_contrast_pair",
+    "cp_12_a": "OOD_contrast_pair",
+    "cp_12_b": "OOD_contrast_pair",
+    "cp_13_a": "OOD_contrast_pair",
+    "cp_13_b": "OOD_contrast_pair",
+    "cp_14_a": "OOD_contrast_pair",
+    "cp_14_b": "OOD_contrast_pair",
+    "long_log_00": "OOD_long_distractor",
+    "long_log_01": "OOD_long_distractor",
+    "long_log_02": "OOD_long_distractor",
+    "long_log_03": "OOD_long_distractor",
+    "long_log_04": "OOD_long_distractor",
+    "long_log_05": "OOD_long_distractor",
+    "long_log_06": "OOD_long_distractor",
+    "long_log_07": "OOD_long_distractor",
+    "long_log_08": "OOD_long_distractor",
+    "long_log_09": "OOD_long_distractor",
+    "long_log_10": "OOD_long_distractor",
+    "long_log_11": "OOD_long_distractor",
+    "long_log_12": "OOD_long_distractor",
+    "long_log_13": "OOD_long_distractor",
+    "long_log_14": "OOD_long_distractor",
+    "long_log_15": "OOD_long_distractor",
+    "long_log_16": "OOD_long_distractor",
+    "long_log_17": "OOD_long_distractor",
+    "long_log_18": "OOD_long_distractor",
+    "long_log_19": "OOD_long_distractor",
+    "ood_hard_00": "OOD_domain_hard",
+    "ood_hard_01": "OOD_domain_hard",
+    "ood_hard_02": "OOD_domain_hard",
+    "ood_hard_03": "OOD_domain_hard",
+    "ood_hard_04": "OOD_domain_hard",
+    "ood_hard_05": "OOD_domain_hard",
+    "ood_hard_06": "OOD_domain_hard",
+    "ood_hard_07": "OOD_domain_hard",
+    "ood_hard_08": "OOD_domain_hard",
+    "ood_hard_09": "OOD_domain_hard",
+    "ood_hard_10": "OOD_domain_hard",
+    "ood_hard_11": "OOD_domain_hard",
+    "ood_hard_12": "OOD_domain_hard",
+    "ood_hard_13": "OOD_domain_hard",
+    "ood_hard_14": "OOD_domain_hard",
+    "ood_hard_15": "OOD_domain_hard",
+    "ood_hard_16": "OOD_domain_hard",
+    "ood_hard_17": "OOD_domain_hard",
+    "ood_hard_18": "OOD_domain_hard",
+    "ood_hard_19": "OOD_domain_hard"
+  },
+  "contrast_pairs": [
+    [
+      "cp_00_a",
+      "cp_00_b"
+    ],
+    [
+      "cp_01_a",
+      "cp_01_b"
+    ],
+    [
+      "cp_02_a",
+      "cp_02_b"
+    ],
+    [
+      "cp_03_a",
+      "cp_03_b"
+    ],
+    [
+      "cp_04_a",
+      "cp_04_b"
+    ],
+    [
+      "cp_05_a",
+      "cp_05_b"
+    ],
+    [
+      "cp_06_a",
+      "cp_06_b"
+    ],
+    [
+      "cp_07_a",
+      "cp_07_b"
+    ],
+    [
+      "cp_08_a",
+      "cp_08_b"
+    ],
+    [
+      "cp_09_a",
+      "cp_09_b"
+    ],
+    [
+      "cp_10_a",
+      "cp_10_b"
+    ],
+    [
+      "cp_11_a",
+      "cp_11_b"
+    ],
+    [
+      "cp_12_a",
+      "cp_12_b"
+    ],
+    [
+      "cp_13_a",
+      "cp_13_b"
+    ],
+    [
+      "cp_14_a",
+      "cp_14_b"
+    ]
+  ]
+}

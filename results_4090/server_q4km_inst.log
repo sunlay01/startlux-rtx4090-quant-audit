@@ -1,0 +1,29 @@
+[21:16:20] StartLux-Prism: StartLux-Decision-v1.1-4B-AutoThink-Q4_K_M.gguf (v1.1 AutoThink) as w4a8 on NVIDIA GeForce RTX 4090 (sm_89, 24 GiB)
+[21:16:20] reading the model file (2.7 GB)
+[21:16:23] weights to the GPU (W4A8: the file's 4-bit blocks): 8/32 layers
+[21:16:23] weights to the GPU (W4A8: the file's 4-bit blocks): 16/32 layers
+[21:16:23] weights to the GPU (W4A8: the file's 4-bit blocks): 24/32 layers
+[21:16:23] weights to the GPU (W4A8: the file's 4-bit blocks): 32/32 layers (0.7 s)
+[21:16:24] CUDA kernels: loading the extension built before for sm_89
+[21:16:24] buffers: batches up to 32,768 tokens, prefix cache 64 entries, 16 thoughts at once; GPU memory 18.8 of 23.5 GiB in use (4.6 s so far)
+[21:16:25] CUDA graphs (a first start also compiles the Triton kernels): 9/34 batch shapes
+[21:16:26] CUDA graphs (a first start also compiles the Triton kernels): 17/34 batch shapes
+[21:16:27] CUDA graphs (a first start also compiles the Triton kernels): 26/34 batch shapes
+[21:16:27] CUDA graphs (a first start also compiles the Triton kernels): 34/34 batch shapes (2.6 s)
+[21:16:28] decode graphs (thoughts): 2/5 batch sizes
+[21:16:28] decode graphs (thoughts): 3/5 batch sizes
+[21:16:28] decode graphs (thoughts): 4/5 batch sizes
+[21:16:28] decode graphs (thoughts): 5/5 batch sizes (0.5 s)
+loaded in 4.6 s, graphs recorded in 3.9 s; max 32768 tokens per batch; GPU memory 19.5 of 23.5 GiB in use
+Ready: http://127.0.0.1:8092/v1/systemone (w4a8), started in 9.3 s
+  POST http://127.0.0.1:8092/v1/systemone   decisions (the TypeSafe System One API)
+  GET  http://127.0.0.1:8092/health         status and limits
+  GET  http://127.0.0.1:8092/v1/models      the model served
+  AutoThink: think_mode "auto" unless a request sets "think_mode" ("never", "auto" or "always"); "return_details": true adds the thought's details
+Try it:
+  curl -s http://127.0.0.1:8092/v1/systemone -H 'Content-Type: application/json' -d '{
+    "state": {"ticket": "I was charged twice for order #4411 and the app still shows it as unpaid."},
+    "questions": {
+      "team": {"type": "choice", "instructions": "Which team should handle this ticket?",
+               "criteria": {"billing": "Payments and refunds", "shipping": "Delivery", "technical": "App and login"}},
+      "urgent": {"type": "noul", "instructions": "Should this ticket be answered today?"}}}'

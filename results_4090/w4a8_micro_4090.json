@@ -1,0 +1,974 @@
+[
+ {
+  "tensor": "blk.0.ffn_gate.weight",
+  "kind": "q4k",
+  "N": 9216,
+  "K": 2560,
+  "M": 1,
+  "w4a8_us": 19.89,
+  "cfg": [
+   6,
+   2
+  ],
+  "default": [
+   6,
+   2
+  ],
+  "w8a8_us": 33.75,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_gate.weight",
+  "kind": "q4k",
+  "N": 9216,
+  "K": 2560,
+  "M": 16,
+  "w4a8_us": 19.64,
+  "cfg": [
+   1,
+   4
+  ],
+  "default": [
+   1,
+   4
+  ],
+  "w8a8_us": 33.76,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_gate.weight",
+  "kind": "q4k",
+  "N": 9216,
+  "K": 2560,
+  "M": 64,
+  "w4a8_us": 32.81,
+  "cfg": [
+   1,
+   4
+  ],
+  "default": [
+   1,
+   4
+  ],
+  "w8a8_us": 34.15,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_gate.weight",
+  "kind": "q4k",
+  "N": 9216,
+  "K": 2560,
+  "M": 128,
+  "w4a8_us": 37.6,
+  "cfg": [
+   7,
+   2
+  ],
+  "default": [
+   7,
+   2
+  ],
+  "w8a8_us": 48.89,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_gate.weight",
+  "kind": "q4k",
+  "N": 9216,
+  "K": 2560,
+  "M": 256,
+  "w4a8_us": 65.98,
+  "cfg": [
+   11,
+   2
+  ],
+  "default": [
+   11,
+   2
+  ],
+  "w8a8_us": 54.52,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_gate.weight",
+  "kind": "q4k",
+  "N": 9216,
+  "K": 2560,
+  "M": 512,
+  "w4a8_us": 99.7,
+  "cfg": [
+   11,
+   2
+  ],
+  "default": [
+   11,
+   2
+  ],
+  "w8a8_us": 96.44,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_gate.weight",
+  "kind": "q4k",
+  "N": 9216,
+  "K": 2560,
+  "M": 1024,
+  "w4a8_us": 177.3,
+  "cfg": [
+   11,
+   2
+  ],
+  "default": [
+   11,
+   2
+  ],
+  "w8a8_us": 146.69,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_gate.weight",
+  "kind": "q4k",
+  "N": 9216,
+  "K": 2560,
+  "M": 2048,
+  "w4a8_us": 328.03,
+  "cfg": [
+   8,
+   2
+  ],
+  "default": [
+   8,
+   2
+  ],
+  "w8a8_us": 295.43,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_gate.weight",
+  "kind": "q4k",
+  "N": 9216,
+  "K": 2560,
+  "M": 4096,
+  "w4a8_us": 661.34,
+  "cfg": [
+   8,
+   2
+  ],
+  "default": [
+   8,
+   2
+  ],
+  "w8a8_us": 564.11,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_down.weight",
+  "kind": "q6k",
+  "N": 2560,
+  "K": 9216,
+  "M": 1,
+  "w4a8_us": 45.73,
+  "cfg": [
+   6,
+   4
+  ],
+  "default": [
+   6,
+   4
+  ],
+  "w8a8_us": 81.66,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_down.weight",
+  "kind": "q6k",
+  "N": 2560,
+  "K": 9216,
+  "M": 16,
+  "w4a8_us": 41.6,
+  "cfg": [
+   0,
+   4
+  ],
+  "default": [
+   0,
+   4
+  ],
+  "w8a8_us": 85.16,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_down.weight",
+  "kind": "q6k",
+  "N": 2560,
+  "K": 9216,
+  "M": 64,
+  "w4a8_us": 45.82,
+  "cfg": [
+   0,
+   4
+  ],
+  "default": [
+   0,
+   4
+  ],
+  "w8a8_us": 82.12,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_down.weight",
+  "kind": "q6k",
+  "N": 2560,
+  "K": 9216,
+  "M": 128,
+  "w4a8_us": 57.97,
+  "cfg": [
+   7,
+   2
+  ],
+  "default": [
+   7,
+   2
+  ],
+  "w8a8_us": 82.97,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_down.weight",
+  "kind": "q6k",
+  "N": 2560,
+  "K": 9216,
+  "M": 256,
+  "w4a8_us": 85.49,
+  "cfg": [
+   7,
+   2
+  ],
+  "default": [
+   7,
+   2
+  ],
+  "w8a8_us": 82.81,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_down.weight",
+  "kind": "q6k",
+  "N": 2560,
+  "K": 9216,
+  "M": 512,
+  "w4a8_us": 141.53,
+  "cfg": [
+   2,
+   2
+  ],
+  "default": [
+   2,
+   2
+  ],
+  "w8a8_us": 84.95,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_down.weight",
+  "kind": "q6k",
+  "N": 2560,
+  "K": 9216,
+  "M": 1024,
+  "w4a8_us": 229.86,
+  "cfg": [
+   2,
+   2
+  ],
+  "default": [
+   2,
+   2
+  ],
+  "w8a8_us": 171.91,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_down.weight",
+  "kind": "q6k",
+  "N": 2560,
+  "K": 9216,
+  "M": 2048,
+  "w4a8_us": 442.19,
+  "cfg": [
+   2,
+   2
+  ],
+  "default": [
+   2,
+   2
+  ],
+  "w8a8_us": 263.52,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ffn_down.weight",
+  "kind": "q6k",
+  "N": 2560,
+  "K": 9216,
+  "M": 4096,
+  "w4a8_us": 875.97,
+  "cfg": [
+   2,
+   2
+  ],
+  "default": [
+   2,
+   2
+  ],
+  "w8a8_us": 472.12,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.ffn_down.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 9216,
+  "M": 1,
+  "w4a8_us": 44.48,
+  "cfg": [
+   6,
+   2
+  ],
+  "default": [
+   6,
+   2
+  ],
+  "w8a8_us": 81.52,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.ffn_down.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 9216,
+  "M": 16,
+  "w4a8_us": 35.37,
+  "cfg": [
+   0,
+   4
+  ],
+  "default": [
+   0,
+   4
+  ],
+  "w8a8_us": 81.69,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.ffn_down.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 9216,
+  "M": 64,
+  "w4a8_us": 35.77,
+  "cfg": [
+   0,
+   4
+  ],
+  "default": [
+   0,
+   4
+  ],
+  "w8a8_us": 81.83,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.ffn_down.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 9216,
+  "M": 128,
+  "w4a8_us": 49.53,
+  "cfg": [
+   0,
+   4
+  ],
+  "default": [
+   0,
+   4
+  ],
+  "w8a8_us": 82.72,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.ffn_down.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 9216,
+  "M": 256,
+  "w4a8_us": 68.64,
+  "cfg": [
+   2,
+   2
+  ],
+  "default": [
+   2,
+   2
+  ],
+  "w8a8_us": 82.75,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.ffn_down.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 9216,
+  "M": 512,
+  "w4a8_us": 121.85,
+  "cfg": [
+   2,
+   2
+  ],
+  "default": [
+   2,
+   2
+  ],
+  "w8a8_us": 85.33,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.ffn_down.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 9216,
+  "M": 1024,
+  "w4a8_us": 240.03,
+  "cfg": [
+   8,
+   2
+  ],
+  "default": [
+   8,
+   2
+  ],
+  "w8a8_us": 172.43,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.ffn_down.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 9216,
+  "M": 2048,
+  "w4a8_us": 360.04,
+  "cfg": [
+   8,
+   2
+  ],
+  "default": [
+   8,
+   2
+  ],
+  "w8a8_us": 264.17,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.ffn_down.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 9216,
+  "M": 4096,
+  "w4a8_us": 619.7,
+  "cfg": [
+   8,
+   2
+  ],
+  "default": [
+   8,
+   2
+  ],
+  "w8a8_us": 469.77,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ssm_out.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 4096,
+  "M": 1,
+  "w4a8_us": 19.06,
+  "cfg": [
+   6,
+   2
+  ],
+  "default": [
+   6,
+   2
+  ],
+  "w8a8_us": 29.22,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ssm_out.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 4096,
+  "M": 16,
+  "w4a8_us": 16.43,
+  "cfg": [
+   0,
+   4
+  ],
+  "default": [
+   0,
+   4
+  ],
+  "w8a8_us": 27.63,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ssm_out.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 4096,
+  "M": 64,
+  "w4a8_us": 16.68,
+  "cfg": [
+   0,
+   4
+  ],
+  "default": [
+   0,
+   4
+  ],
+  "w8a8_us": 27.76,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ssm_out.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 4096,
+  "M": 128,
+  "w4a8_us": 22.45,
+  "cfg": [
+   0,
+   4
+  ],
+  "default": [
+   0,
+   4
+  ],
+  "w8a8_us": 28.12,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ssm_out.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 4096,
+  "M": 256,
+  "w4a8_us": 31.67,
+  "cfg": [
+   2,
+   2
+  ],
+  "default": [
+   2,
+   2
+  ],
+  "w8a8_us": 28.16,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ssm_out.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 4096,
+  "M": 512,
+  "w4a8_us": 52.7,
+  "cfg": [
+   2,
+   2
+  ],
+  "default": [
+   2,
+   2
+  ],
+  "w8a8_us": 44.25,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ssm_out.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 4096,
+  "M": 1024,
+  "w4a8_us": 111.98,
+  "cfg": [
+   8,
+   2
+  ],
+  "default": [
+   8,
+   2
+  ],
+  "w8a8_us": 69.43,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ssm_out.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 4096,
+  "M": 2048,
+  "w4a8_us": 168.04,
+  "cfg": [
+   8,
+   2
+  ],
+  "default": [
+   8,
+   2
+  ],
+  "w8a8_us": 122.92,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.ssm_out.weight",
+  "kind": "q4k",
+  "N": 2560,
+  "K": 4096,
+  "M": 4096,
+  "w4a8_us": 284.25,
+  "cfg": [
+   8,
+   2
+  ],
+  "default": [
+   8,
+   2
+  ],
+  "w8a8_us": 240.22,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.attn_qkv.weight",
+  "kind": "q6k",
+  "N": 8192,
+  "K": 2560,
+  "M": 1,
+  "w4a8_us": 27.06,
+  "cfg": [
+   6,
+   4
+  ],
+  "default": [
+   6,
+   4
+  ],
+  "w8a8_us": 26.42,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.attn_qkv.weight",
+  "kind": "q6k",
+  "N": 8192,
+  "K": 2560,
+  "M": 16,
+  "w4a8_us": 26.94,
+  "cfg": [
+   0,
+   4
+  ],
+  "default": [
+   0,
+   4
+  ],
+  "w8a8_us": 26.4,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.attn_qkv.weight",
+  "kind": "q6k",
+  "N": 8192,
+  "K": 2560,
+  "M": 64,
+  "w4a8_us": 27.69,
+  "cfg": [
+   2,
+   4
+  ],
+  "default": [
+   2,
+   4
+  ],
+  "w8a8_us": 26.43,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.attn_qkv.weight",
+  "kind": "q6k",
+  "N": 8192,
+  "K": 2560,
+  "M": 128,
+  "w4a8_us": 32.3,
+  "cfg": [
+   7,
+   2
+  ],
+  "default": [
+   7,
+   2
+  ],
+  "w8a8_us": 36.35,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.attn_qkv.weight",
+  "kind": "q6k",
+  "N": 8192,
+  "K": 2560,
+  "M": 256,
+  "w4a8_us": 60.13,
+  "cfg": [
+   7,
+   2
+  ],
+  "default": [
+   7,
+   2
+  ],
+  "w8a8_us": 41.21,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.attn_qkv.weight",
+  "kind": "q6k",
+  "N": 8192,
+  "K": 2560,
+  "M": 512,
+  "w4a8_us": 105.29,
+  "cfg": [
+   2,
+   2
+  ],
+  "default": [
+   2,
+   2
+  ],
+  "w8a8_us": 71.39,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.attn_qkv.weight",
+  "kind": "q6k",
+  "N": 8192,
+  "K": 2560,
+  "M": 1024,
+  "w4a8_us": 205.72,
+  "cfg": [
+   2,
+   2
+  ],
+  "default": [
+   2,
+   2
+  ],
+  "w8a8_us": 131.16,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.attn_qkv.weight",
+  "kind": "q6k",
+  "N": 8192,
+  "K": 2560,
+  "M": 2048,
+  "w4a8_us": 410.57,
+  "cfg": [
+   2,
+   2
+  ],
+  "default": [
+   2,
+   2
+  ],
+  "w8a8_us": 260.24,
+  "times": {}
+ },
+ {
+  "tensor": "blk.0.attn_qkv.weight",
+  "kind": "q6k",
+  "N": 8192,
+  "K": 2560,
+  "M": 4096,
+  "w4a8_us": 823.08,
+  "cfg": [
+   2,
+   2
+  ],
+  "default": [
+   2,
+   2
+  ],
+  "w8a8_us": 504.01,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.attn_qkv.weight",
+  "kind": "q4k",
+  "N": 8192,
+  "K": 2560,
+  "M": 1,
+  "w4a8_us": 18.17,
+  "cfg": [
+   6,
+   2
+  ],
+  "default": [
+   6,
+   2
+  ],
+  "w8a8_us": 26.27,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.attn_qkv.weight",
+  "kind": "q4k",
+  "N": 8192,
+  "K": 2560,
+  "M": 16,
+  "w4a8_us": 17.06,
+  "cfg": [
+   1,
+   4
+  ],
+  "default": [
+   1,
+   4
+  ],
+  "w8a8_us": 26.26,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.attn_qkv.weight",
+  "kind": "q4k",
+  "N": 8192,
+  "K": 2560,
+  "M": 64,
+  "w4a8_us": 17.37,
+  "cfg": [
+   1,
+   4
+  ],
+  "default": [
+   1,
+   4
+  ],
+  "w8a8_us": 26.28,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.attn_qkv.weight",
+  "kind": "q4k",
+  "N": 8192,
+  "K": 2560,
+  "M": 128,
+  "w4a8_us": 23.83,
+  "cfg": [
+   7,
+   2
+  ],
+  "default": [
+   7,
+   2
+  ],
+  "w8a8_us": 36.05,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.attn_qkv.weight",
+  "kind": "q4k",
+  "N": 8192,
+  "K": 2560,
+  "M": 256,
+  "w4a8_us": 42.39,
+  "cfg": [
+   11,
+   2
+  ],
+  "default": [
+   11,
+   2
+  ],
+  "w8a8_us": 41.2,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.attn_qkv.weight",
+  "kind": "q4k",
+  "N": 8192,
+  "K": 2560,
+  "M": 512,
+  "w4a8_us": 81.26,
+  "cfg": [
+   11,
+   2
+  ],
+  "default": [
+   11,
+   2
+  ],
+  "w8a8_us": 71.61,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.attn_qkv.weight",
+  "kind": "q4k",
+  "N": 8192,
+  "K": 2560,
+  "M": 1024,
+  "w4a8_us": 157.28,
+  "cfg": [
+   11,
+   2
+  ],
+  "default": [
+   11,
+   2
+  ],
+  "w8a8_us": 132.08,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.attn_qkv.weight",
+  "kind": "q4k",
+  "N": 8192,
+  "K": 2560,
+  "M": 2048,
+  "w4a8_us": 291.3,
+  "cfg": [
+   8,
+   2
+  ],
+  "default": [
+   8,
+   2
+  ],
+  "w8a8_us": 260.41,
+  "times": {}
+ },
+ {
+  "tensor": "blk.4.attn_qkv.weight",
+  "kind": "q4k",
+  "N": 8192,
+  "K": 2560,
+  "M": 4096,
+  "w4a8_us": 577.68,
+  "cfg": [
+   8,
+   2
+  ],
+  "default": [
+   8,
+   2
+  ],
+  "w8a8_us": 505.88,
+  "times": {}
+ }
+]

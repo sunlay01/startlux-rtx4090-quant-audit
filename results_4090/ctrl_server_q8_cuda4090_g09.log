@@ -1,0 +1,34 @@
+[22:26:08] StartLux-Prism: StartLux-Decision-v1.1-4B-AutoThink-Q8_0.gguf (v1.1 AutoThink) as int8 on NVIDIA GeForce RTX 4090 (sm_89, 24 GiB)
+[22:26:08] reading the model file (4.5 GB)
+[22:26:14] weights to the GPU (bf16): 8/32 layers
+[22:26:14] weights to the GPU (bf16): 16/32 layers
+[22:26:14] weights to the GPU (bf16): 24/32 layers
+[22:26:14] weights to the GPU (bf16): 32/32 layers (0.8 s)
+[22:26:14] int8 activation ranges: /root/.cache/startlux-prism/calib/StartLux-Decision-v1.1-4B-AutoThink-Q8_0-4482402752-v1.pt
+[22:26:15] int8 weights (SmoothQuant): 8/32 layers
+[22:26:15] int8 weights (SmoothQuant): 16/32 layers
+[22:26:15] int8 weights (SmoothQuant): 24/32 layers
+[22:26:15] int8 weights (SmoothQuant): 32/32 layers (1.1 s)
+[22:26:16] CUDA kernels: loading the extension built before for sm_89
+[22:26:16] buffers: batches up to 8,192 tokens, prefix cache 64 entries, 8 thoughts at once; GPU memory 12.6 of 23.5 GiB in use (8.0 s so far)
+[22:26:17] CUDA graphs (a first start also compiles the Triton kernels): 7/28 batch shapes
+[22:26:18] CUDA graphs (a first start also compiles the Triton kernels): 14/28 batch shapes
+[22:26:18] CUDA graphs (a first start also compiles the Triton kernels): 21/28 batch shapes
+[22:26:18] CUDA graphs (a first start also compiles the Triton kernels): 28/28 batch shapes (2.1 s)
+[22:26:20] decode graphs (thoughts): 1/4 batch sizes
+[22:26:20] decode graphs (thoughts): 2/4 batch sizes
+[22:26:20] decode graphs (thoughts): 3/4 batch sizes
+[22:26:20] decode graphs (thoughts): 4/4 batch sizes (0.4 s)
+loaded in 8.0 s, graphs recorded in 3.8 s; max 8192 tokens per batch; GPU memory 13.3 of 23.5 GiB in use
+Ready: http://127.0.0.1:8096/v1/systemone (int8), started in 12.6 s
+  POST http://127.0.0.1:8096/v1/systemone   decisions (the TypeSafe System One API)
+  GET  http://127.0.0.1:8096/health         status and limits
+  GET  http://127.0.0.1:8096/v1/models      the model served
+  AutoThink: think_mode "auto" unless a request sets "think_mode" ("never", "auto" or "always"); "return_details": true adds the thought's details
+Try it:
+  curl -s http://127.0.0.1:8096/v1/systemone -H 'Content-Type: application/json' -d '{
+    "state": {"ticket": "I was charged twice for order #4411 and the app still shows it as unpaid."},
+    "questions": {
+      "team": {"type": "choice", "instructions": "Which team should handle this ticket?",
+               "criteria": {"billing": "Payments and refunds", "shipping": "Delivery", "technical": "App and login"}},
+      "urgent": {"type": "noul", "instructions": "Should this ticket be answered today?"}}}'

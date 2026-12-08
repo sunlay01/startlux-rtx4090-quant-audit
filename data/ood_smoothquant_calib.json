@@ -1,0 +1,466 @@
+[
+  [
+    {
+      "ticket": "My annual enterprise invoice #4409 has the wrong VAT number."
+    },
+    {
+      "team": {
+        "type": "choice",
+        "instructions": "Route the ticket to the right team.",
+        "criteria": {
+          "billing": "Invoices/refunds",
+          "shipping": "Delivery/customs",
+          "technical": "Bugs/SSO/webhooks"
+        }
+      },
+      "urgent": {
+        "type": "noul",
+        "instructions": "Requires urgent same-day action?"
+      }
+    }
+  ],
+  [
+    {
+      "ticket": "Courier left the fragile glass monitor at the wrong building entrance."
+    },
+    {
+      "team": {
+        "type": "choice",
+        "instructions": "Route the ticket to the right team.",
+        "criteria": {
+          "billing": "Invoices/refunds",
+          "shipping": "Delivery/customs",
+          "technical": "Bugs/SSO/webhooks"
+        }
+      },
+      "urgent": {
+        "type": "noul",
+        "instructions": "Requires urgent same-day action?"
+      }
+    }
+  ],
+  [
+    {
+      "ticket": "SSO login redirects in an infinite loop on Firefox 132."
+    },
+    {
+      "team": {
+        "type": "choice",
+        "instructions": "Route the ticket to the right team.",
+        "criteria": {
+          "billing": "Invoices/refunds",
+          "shipping": "Delivery/customs",
+          "technical": "Bugs/SSO/webhooks"
+        }
+      },
+      "urgent": {
+        "type": "noul",
+        "instructions": "Requires urgent same-day action?"
+      }
+    }
+  ],
+  [
+    {
+      "ticket": "Please add a second billing contact email to our workspace."
+    },
+    {
+      "team": {
+        "type": "choice",
+        "instructions": "Route the ticket to the right team.",
+        "criteria": {
+          "billing": "Invoices/refunds",
+          "shipping": "Delivery/customs",
+          "technical": "Bugs/SSO/webhooks"
+        }
+      },
+      "urgent": {
+        "type": "noul",
+        "instructions": "Requires urgent same-day action?"
+      }
+    }
+  ],
+  [
+    {
+      "ticket": "Tracking number has been stuck at customs clearance for 9 days."
+    },
+    {
+      "team": {
+        "type": "choice",
+        "instructions": "Route the ticket to the right team.",
+        "criteria": {
+          "billing": "Invoices/refunds",
+          "shipping": "Delivery/customs",
+          "technical": "Bugs/SSO/webhooks"
+        }
+      },
+      "urgent": {
+        "type": "noul",
+        "instructions": "Requires urgent same-day action?"
+      }
+    }
+  ],
+  [
+    {
+      "ticket": "Export to CSV produces garbled UTF-8 characters for Japanese names."
+    },
+    {
+      "team": {
+        "type": "choice",
+        "instructions": "Route the ticket to the right team.",
+        "criteria": {
+          "billing": "Invoices/refunds",
+          "shipping": "Delivery/customs",
+          "technical": "Bugs/SSO/webhooks"
+        }
+      },
+      "urgent": {
+        "type": "noul",
+        "instructions": "Requires urgent same-day action?"
+      }
+    }
+  ],
+  [
+    {
+      "ticket": "Need a prorated refund after downgrading from 20 seats to 5 seats."
+    },
+    {
+      "team": {
+        "type": "choice",
+        "instructions": "Route the ticket to the right team.",
+        "criteria": {
+          "billing": "Invoices/refunds",
+          "shipping": "Delivery/customs",
+          "technical": "Bugs/SSO/webhooks"
+        }
+      },
+      "urgent": {
+        "type": "noul",
+        "instructions": "Requires urgent same-day action?"
+      }
+    }
+  ],
+  [
+    {
+      "ticket": "Webhook retries are firing 10 times per second after a 502 response."
+    },
+    {
+      "team": {
+        "type": "choice",
+        "instructions": "Route the ticket to the right team.",
+        "criteria": {
+          "billing": "Invoices/refunds",
+          "shipping": "Delivery/customs",
+          "technical": "Bugs/SSO/webhooks"
+        }
+      },
+      "urgent": {
+        "type": "noul",
+        "instructions": "Requires urgent same-day action?"
+      }
+    }
+  ],
+  [
+    {
+      "policy": "Warranty covers manufacturing defects for 24 months excluding water damage.",
+      "case": "Device is 10 months old, speaker stopped working, liquid indicator is clean."
+    },
+    {
+      "decision": {
+        "type": "choice",
+        "instructions": "Apply policy strictly.",
+        "criteria": {
+          "allow": "Approve/cover",
+          "deny": "Reject/block"
+        }
+      }
+    }
+  ],
+  [
+    {
+      "policy": "Warranty covers manufacturing defects for 24 months excluding water damage.",
+      "case": "Device is 10 months old, speaker stopped working, liquid indicator turned red."
+    },
+    {
+      "decision": {
+        "type": "choice",
+        "instructions": "Apply policy strictly.",
+        "criteria": {
+          "allow": "Approve/cover",
+          "deny": "Reject/block"
+        }
+      }
+    }
+  ],
+  [
+    {
+      "policy": "Deploy freeze: No production releases on Fridays after 15:00 UTC unless severity-0 hotfix.",
+      "case": "Release requested Friday 16:30 UTC for a minor UI copy update."
+    },
+    {
+      "decision": {
+        "type": "choice",
+        "instructions": "Apply policy strictly.",
+        "criteria": {
+          "allow": "Approve/cover",
+          "deny": "Reject/block"
+        }
+      }
+    }
+  ],
+  [
+    {
+      "policy": "Deploy freeze: No production releases on Fridays after 15:00 UTC unless severity-0 hotfix.",
+      "case": "Release requested Friday 16:30 UTC for a severity-0 auth bypass hotfix."
+    },
+    {
+      "decision": {
+        "type": "choice",
+        "instructions": "Apply policy strictly.",
+        "criteria": {
+          "allow": "Approve/cover",
+          "deny": "Reject/block"
+        }
+      }
+    }
+  ],
+  [
+    {
+      "policy": "Expense approval: Meals over $75 require VP sign-off unless client attendees >= 2.",
+      "case": "Receipt: $92 dinner, 0 client attendees, manager approved only."
+    },
+    {
+      "decision": {
+        "type": "choice",
+        "instructions": "Apply policy strictly.",
+        "criteria": {
+          "allow": "Approve/cover",
+          "deny": "Reject/block"
+        }
+      }
+    }
+  ],
+  [
+    {
+      "policy": "Expense approval: Meals over $75 require VP sign-off unless client attendees >= 2.",
+      "case": "Receipt: $92 dinner, 3 client attendees, manager approved."
+    },
+    {
+      "decision": {
+        "type": "choice",
+        "instructions": "Apply policy strictly.",
+        "criteria": {
+          "allow": "Approve/cover",
+          "deny": "Reject/block"
+        }
+      }
+    }
+  ],
+  [
+    {
+      "policy": "Parking permit: Valid in Garage B only on weekdays; weekends require Garage C.",
+      "case": "Driver parked in Garage B on Saturday afternoon."
+    },
+    {
+      "decision": {
+        "type": "choice",
+        "instructions": "Apply policy strictly.",
+        "criteria": {
+          "allow": "Approve/cover",
+          "deny": "Reject/block"
+        }
+      }
+    }
+  ],
+  [
+    {
+      "policy": "Parking permit: Valid in Garage B only on weekdays; weekends require Garage C.",
+      "case": "Driver parked in Garage B on Wednesday morning."
+    },
+    {
+      "decision": {
+        "type": "choice",
+        "instructions": "Apply policy strictly.",
+        "criteria": {
+          "allow": "Approve/cover",
+          "deny": "Reject/block"
+        }
+      }
+    }
+  ],
+  [
+    {
+      "cluster_log": "2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=8 bytes=1024\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=9 bytes=1041\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=10 bytes=1058\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=11 bytes=1075\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=12 bytes=1092\n2026-10-12 04:05:00 ERROR db-replica-0: checksum mismatch on shard 0, replication halted\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=14 bytes=1126\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=15 bytes=1143\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=16 bytes=1160\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=17 bytes=1177\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=18 bytes=1194\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=19 bytes=1211\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=20 bytes=1228\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=21 bytes=1245\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=22 bytes=1262\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=23 bytes=1279\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=24 bytes=1296\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=25 bytes=1313\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=26 bytes=1330\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=27 bytes=1347\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=28 bytes=1364\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=29 bytes=1381\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=30 bytes=1398\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=31 bytes=1415\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=32 bytes=1432\n2026-10-12 04:25:25 INFO proxy-1: status=200 rtt_ms=8 bytes=1449\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=9 bytes=1466\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=10 bytes=1483\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=11 bytes=1500\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=12 bytes=1517\n2026-10-12 04:30:30 INFO proxy-0: status=200 rtt_ms=13 bytes=1534\n2026-10-12 04:31:43 INFO proxy-1: status=200 rtt_ms=14 bytes=1551\n2026-10-12 04:32:56 INFO proxy-2: status=200 rtt_ms=15 bytes=1568\n2026-10-12 04:33:09 INFO proxy-3: status=200 rtt_ms=16 bytes=1585\n2026-10-12 04:34:22 INFO proxy-4: status=200 rtt_ms=17 bytes=1602\n2026-10-12 04:35:35 INFO proxy-5: status=200 rtt_ms=18 bytes=1619\n2026-10-12 04:36:48 INFO proxy-0: status=200 rtt_ms=19 bytes=1636\n2026-10-12 04:37:01 INFO proxy-1: status=200 rtt_ms=20 bytes=1653\n2026-10-12 04:38:14 INFO proxy-2: status=200 rtt_ms=21 bytes=1670\n2026-10-12 04:39:27 INFO proxy-3: status=200 rtt_ms=22 bytes=1687\n2026-10-12 04:40:40 INFO proxy-4: status=200 rtt_ms=23 bytes=1704\n2026-10-12 04:41:53 INFO proxy-5: status=200 rtt_ms=24 bytes=1721\n2026-10-12 04:42:06 INFO proxy-0: status=200 rtt_ms=25 bytes=1738\n2026-10-12 04:43:19 INFO proxy-1: status=200 rtt_ms=26 bytes=1755\n2026-10-12 04:44:32 INFO proxy-2: status=200 rtt_ms=27 bytes=1772\n2026-10-12 04:45:45 INFO proxy-3: status=200 rtt_ms=28 bytes=1789\n2026-10-12 04:46:58 INFO proxy-4: status=200 rtt_ms=29 bytes=1806\n2026-10-12 04:47:11 INFO proxy-5: status=200 rtt_ms=30 bytes=1823\n2026-10-12 04:48:24 INFO proxy-0: status=200 rtt_ms=31 bytes=1840\n2026-10-12 04:49:37 INFO proxy-1: status=200 rtt_ms=32 bytes=1857\n2026-10-12 04:50:50 INFO proxy-2: status=200 rtt_ms=8 bytes=1874\n2026-10-12 04:51:03 INFO proxy-3: status=200 rtt_ms=9 bytes=1891\n2026-10-12 04:52:16 INFO proxy-4: status=200 rtt_ms=10 bytes=1908\n2026-10-12 04:53:29 INFO proxy-5: status=200 rtt_ms=11 bytes=1925\n2026-10-12 04:54:42 INFO proxy-0: status=200 rtt_ms=12 bytes=1942\n2026-10-12 04:55:55 INFO proxy-1: status=200 rtt_ms=13 bytes=1959\n2026-10-12 04:56:08 INFO proxy-2: status=200 rtt_ms=14 bytes=1976\n2026-10-12 04:57:21 INFO proxy-3: status=200 rtt_ms=15 bytes=1993\n2026-10-12 04:58:34 INFO proxy-4: status=200 rtt_ms=16 bytes=2010\n2026-10-12 04:59:47 INFO proxy-5: status=200 rtt_ms=17 bytes=2027\n2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=18 bytes=2044\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=19 bytes=2061\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=20 bytes=2078\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=21 bytes=2095\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=22 bytes=2112\n2026-10-12 04:05:05 INFO proxy-5: status=200 rtt_ms=23 bytes=2129\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=24 bytes=2146\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=25 bytes=2163\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=26 bytes=2180\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=27 bytes=2197\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=28 bytes=2214\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=29 bytes=2231\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=30 bytes=2248\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=31 bytes=2265\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=32 bytes=2282\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=8 bytes=2299\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=9 bytes=2316\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=10 bytes=2333\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=11 bytes=2350\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=12 bytes=2367\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=13 bytes=2384\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=14 bytes=2401\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=15 bytes=2418\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=16 bytes=2435\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=17 bytes=2452\n2026-10-12 04:25:25 INFO proxy-1: status=200 rtt_ms=18 bytes=2469\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=19 bytes=2486\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=20 bytes=2503\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=21 bytes=2520\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=22 bytes=2537"
+    },
+    {
+      "degraded": {
+        "type": "noul",
+        "instructions": "Is any database replica halted or corrupted?"
+      }
+    }
+  ],
+  [
+    {
+      "cluster_log": "2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=8 bytes=1024\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=9 bytes=1041\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=10 bytes=1058\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=11 bytes=1075\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=12 bytes=1092\n2026-10-12 04:05:05 INFO proxy-5: status=200 rtt_ms=13 bytes=1109\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=14 bytes=1126\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=15 bytes=1143\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=16 bytes=1160\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=17 bytes=1177\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=18 bytes=1194\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=19 bytes=1211\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=20 bytes=1228\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=21 bytes=1245\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=22 bytes=1262\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=23 bytes=1279\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=24 bytes=1296\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=25 bytes=1313\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=26 bytes=1330\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=27 bytes=1347\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=28 bytes=1364\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=29 bytes=1381\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=30 bytes=1398\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=31 bytes=1415\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=32 bytes=1432\n2026-10-12 04:25:00 ERROR db-replica-1: checksum mismatch on shard 1, replication halted\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=9 bytes=1466\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=10 bytes=1483\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=11 bytes=1500\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=12 bytes=1517\n2026-10-12 04:30:30 INFO proxy-0: status=200 rtt_ms=13 bytes=1534\n2026-10-12 04:31:43 INFO proxy-1: status=200 rtt_ms=14 bytes=1551\n2026-10-12 04:32:56 INFO proxy-2: status=200 rtt_ms=15 bytes=1568\n2026-10-12 04:33:09 INFO proxy-3: status=200 rtt_ms=16 bytes=1585\n2026-10-12 04:34:22 INFO proxy-4: status=200 rtt_ms=17 bytes=1602\n2026-10-12 04:35:35 INFO proxy-5: status=200 rtt_ms=18 bytes=1619\n2026-10-12 04:36:48 INFO proxy-0: status=200 rtt_ms=19 bytes=1636\n2026-10-12 04:37:01 INFO proxy-1: status=200 rtt_ms=20 bytes=1653\n2026-10-12 04:38:14 INFO proxy-2: status=200 rtt_ms=21 bytes=1670\n2026-10-12 04:39:27 INFO proxy-3: status=200 rtt_ms=22 bytes=1687\n2026-10-12 04:40:40 INFO proxy-4: status=200 rtt_ms=23 bytes=1704\n2026-10-12 04:41:53 INFO proxy-5: status=200 rtt_ms=24 bytes=1721\n2026-10-12 04:42:06 INFO proxy-0: status=200 rtt_ms=25 bytes=1738\n2026-10-12 04:43:19 INFO proxy-1: status=200 rtt_ms=26 bytes=1755\n2026-10-12 04:44:32 INFO proxy-2: status=200 rtt_ms=27 bytes=1772\n2026-10-12 04:45:45 INFO proxy-3: status=200 rtt_ms=28 bytes=1789\n2026-10-12 04:46:58 INFO proxy-4: status=200 rtt_ms=29 bytes=1806\n2026-10-12 04:47:11 INFO proxy-5: status=200 rtt_ms=30 bytes=1823\n2026-10-12 04:48:24 INFO proxy-0: status=200 rtt_ms=31 bytes=1840\n2026-10-12 04:49:37 INFO proxy-1: status=200 rtt_ms=32 bytes=1857\n2026-10-12 04:50:50 INFO proxy-2: status=200 rtt_ms=8 bytes=1874\n2026-10-12 04:51:03 INFO proxy-3: status=200 rtt_ms=9 bytes=1891\n2026-10-12 04:52:16 INFO proxy-4: status=200 rtt_ms=10 bytes=1908\n2026-10-12 04:53:29 INFO proxy-5: status=200 rtt_ms=11 bytes=1925\n2026-10-12 04:54:42 INFO proxy-0: status=200 rtt_ms=12 bytes=1942\n2026-10-12 04:55:55 INFO proxy-1: status=200 rtt_ms=13 bytes=1959\n2026-10-12 04:56:08 INFO proxy-2: status=200 rtt_ms=14 bytes=1976\n2026-10-12 04:57:21 INFO proxy-3: status=200 rtt_ms=15 bytes=1993\n2026-10-12 04:58:34 INFO proxy-4: status=200 rtt_ms=16 bytes=2010\n2026-10-12 04:59:47 INFO proxy-5: status=200 rtt_ms=17 bytes=2027\n2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=18 bytes=2044\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=19 bytes=2061\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=20 bytes=2078\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=21 bytes=2095\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=22 bytes=2112\n2026-10-12 04:05:05 INFO proxy-5: status=200 rtt_ms=23 bytes=2129\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=24 bytes=2146\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=25 bytes=2163\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=26 bytes=2180\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=27 bytes=2197\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=28 bytes=2214\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=29 bytes=2231\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=30 bytes=2248\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=31 bytes=2265\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=32 bytes=2282\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=8 bytes=2299\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=9 bytes=2316\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=10 bytes=2333\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=11 bytes=2350\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=12 bytes=2367\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=13 bytes=2384\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=14 bytes=2401\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=15 bytes=2418\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=16 bytes=2435\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=17 bytes=2452\n2026-10-12 04:25:25 INFO proxy-1: status=200 rtt_ms=18 bytes=2469\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=19 bytes=2486\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=20 bytes=2503\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=21 bytes=2520\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=22 bytes=2537"
+    },
+    {
+      "degraded": {
+        "type": "noul",
+        "instructions": "Is any database replica halted or corrupted?"
+      }
+    }
+  ],
+  [
+    {
+      "cluster_log": "2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=8 bytes=1024\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=9 bytes=1041\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=10 bytes=1058\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=11 bytes=1075\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=12 bytes=1092\n2026-10-12 04:05:05 INFO proxy-5: status=200 rtt_ms=13 bytes=1109\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=14 bytes=1126\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=15 bytes=1143\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=16 bytes=1160\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=17 bytes=1177\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=18 bytes=1194\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=19 bytes=1211\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=20 bytes=1228\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=21 bytes=1245\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=22 bytes=1262\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=23 bytes=1279\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=24 bytes=1296\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=25 bytes=1313\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=26 bytes=1330\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=27 bytes=1347\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=28 bytes=1364\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=29 bytes=1381\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=30 bytes=1398\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=31 bytes=1415\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=32 bytes=1432\n2026-10-12 04:25:25 INFO proxy-1: status=200 rtt_ms=8 bytes=1449\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=9 bytes=1466\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=10 bytes=1483\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=11 bytes=1500\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=12 bytes=1517\n2026-10-12 04:30:30 INFO proxy-0: status=200 rtt_ms=13 bytes=1534\n2026-10-12 04:31:43 INFO proxy-1: status=200 rtt_ms=14 bytes=1551\n2026-10-12 04:32:56 INFO proxy-2: status=200 rtt_ms=15 bytes=1568\n2026-10-12 04:33:09 INFO proxy-3: status=200 rtt_ms=16 bytes=1585\n2026-10-12 04:34:22 INFO proxy-4: status=200 rtt_ms=17 bytes=1602\n2026-10-12 04:35:35 INFO proxy-5: status=200 rtt_ms=18 bytes=1619\n2026-10-12 04:36:48 INFO proxy-0: status=200 rtt_ms=19 bytes=1636\n2026-10-12 04:37:01 INFO proxy-1: status=200 rtt_ms=20 bytes=1653\n2026-10-12 04:38:14 INFO proxy-2: status=200 rtt_ms=21 bytes=1670\n2026-10-12 04:39:27 INFO proxy-3: status=200 rtt_ms=22 bytes=1687\n2026-10-12 04:40:40 INFO proxy-4: status=200 rtt_ms=23 bytes=1704\n2026-10-12 04:41:53 INFO proxy-5: status=200 rtt_ms=24 bytes=1721\n2026-10-12 04:42:06 INFO proxy-0: status=200 rtt_ms=25 bytes=1738\n2026-10-12 04:43:19 INFO proxy-1: status=200 rtt_ms=26 bytes=1755\n2026-10-12 04:44:32 INFO proxy-2: status=200 rtt_ms=27 bytes=1772\n2026-10-12 04:45:45 INFO proxy-3: status=200 rtt_ms=28 bytes=1789\n2026-10-12 04:46:58 INFO proxy-4: status=200 rtt_ms=29 bytes=1806\n2026-10-12 04:47:11 INFO proxy-5: status=200 rtt_ms=30 bytes=1823\n2026-10-12 04:48:24 INFO proxy-0: status=200 rtt_ms=31 bytes=1840\n2026-10-12 04:49:37 INFO proxy-1: status=200 rtt_ms=32 bytes=1857\n2026-10-12 04:50:50 INFO proxy-2: status=200 rtt_ms=8 bytes=1874\n2026-10-12 04:51:03 INFO proxy-3: status=200 rtt_ms=9 bytes=1891\n2026-10-12 04:52:16 INFO proxy-4: status=200 rtt_ms=10 bytes=1908\n2026-10-12 04:53:29 INFO proxy-5: status=200 rtt_ms=11 bytes=1925\n2026-10-12 04:54:42 INFO proxy-0: status=200 rtt_ms=12 bytes=1942\n2026-10-12 04:55:00 ERROR db-replica-2: checksum mismatch on shard 2, replication halted\n2026-10-12 04:56:08 INFO proxy-2: status=200 rtt_ms=14 bytes=1976\n2026-10-12 04:57:21 INFO proxy-3: status=200 rtt_ms=15 bytes=1993\n2026-10-12 04:58:34 INFO proxy-4: status=200 rtt_ms=16 bytes=2010\n2026-10-12 04:59:47 INFO proxy-5: status=200 rtt_ms=17 bytes=2027\n2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=18 bytes=2044\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=19 bytes=2061\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=20 bytes=2078\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=21 bytes=2095\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=22 bytes=2112\n2026-10-12 04:05:05 INFO proxy-5: status=200 rtt_ms=23 bytes=2129\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=24 bytes=2146\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=25 bytes=2163\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=26 bytes=2180\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=27 bytes=2197\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=28 bytes=2214\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=29 bytes=2231\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=30 bytes=2248\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=31 bytes=2265\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=32 bytes=2282\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=8 bytes=2299\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=9 bytes=2316\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=10 bytes=2333\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=11 bytes=2350\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=12 bytes=2367\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=13 bytes=2384\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=14 bytes=2401\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=15 bytes=2418\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=16 bytes=2435\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=17 bytes=2452\n2026-10-12 04:25:25 INFO proxy-1: status=200 rtt_ms=18 bytes=2469\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=19 bytes=2486\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=20 bytes=2503\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=21 bytes=2520\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=22 bytes=2537"
+    },
+    {
+      "degraded": {
+        "type": "noul",
+        "instructions": "Is any database replica halted or corrupted?"
+      }
+    }
+  ],
+  [
+    {
+      "cluster_log": "2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=8 bytes=1024\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=9 bytes=1041\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=10 bytes=1058\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=11 bytes=1075\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=12 bytes=1092\n2026-10-12 04:05:05 INFO proxy-5: status=200 rtt_ms=13 bytes=1109\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=14 bytes=1126\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=15 bytes=1143\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=16 bytes=1160\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=17 bytes=1177\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=18 bytes=1194\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=19 bytes=1211\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=20 bytes=1228\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=21 bytes=1245\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=22 bytes=1262\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=23 bytes=1279\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=24 bytes=1296\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=25 bytes=1313\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=26 bytes=1330\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=27 bytes=1347\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=28 bytes=1364\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=29 bytes=1381\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=30 bytes=1398\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=31 bytes=1415\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=32 bytes=1432\n2026-10-12 04:25:25 INFO proxy-1: status=200 rtt_ms=8 bytes=1449\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=9 bytes=1466\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=10 bytes=1483\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=11 bytes=1500\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=12 bytes=1517\n2026-10-12 04:30:30 INFO proxy-0: status=200 rtt_ms=13 bytes=1534\n2026-10-12 04:31:43 INFO proxy-1: status=200 rtt_ms=14 bytes=1551\n2026-10-12 04:32:56 INFO proxy-2: status=200 rtt_ms=15 bytes=1568\n2026-10-12 04:33:09 INFO proxy-3: status=200 rtt_ms=16 bytes=1585\n2026-10-12 04:34:22 INFO proxy-4: status=200 rtt_ms=17 bytes=1602\n2026-10-12 04:35:35 INFO proxy-5: status=200 rtt_ms=18 bytes=1619\n2026-10-12 04:36:48 INFO proxy-0: status=200 rtt_ms=19 bytes=1636\n2026-10-12 04:37:01 INFO proxy-1: status=200 rtt_ms=20 bytes=1653\n2026-10-12 04:38:14 INFO proxy-2: status=200 rtt_ms=21 bytes=1670\n2026-10-12 04:39:27 INFO proxy-3: status=200 rtt_ms=22 bytes=1687\n2026-10-12 04:40:40 INFO proxy-4: status=200 rtt_ms=23 bytes=1704\n2026-10-12 04:41:53 INFO proxy-5: status=200 rtt_ms=24 bytes=1721\n2026-10-12 04:42:06 INFO proxy-0: status=200 rtt_ms=25 bytes=1738\n2026-10-12 04:43:19 INFO proxy-1: status=200 rtt_ms=26 bytes=1755\n2026-10-12 04:44:32 INFO proxy-2: status=200 rtt_ms=27 bytes=1772\n2026-10-12 04:45:45 INFO proxy-3: status=200 rtt_ms=28 bytes=1789\n2026-10-12 04:46:58 INFO proxy-4: status=200 rtt_ms=29 bytes=1806\n2026-10-12 04:47:11 INFO proxy-5: status=200 rtt_ms=30 bytes=1823\n2026-10-12 04:48:24 INFO proxy-0: status=200 rtt_ms=31 bytes=1840\n2026-10-12 04:49:37 INFO proxy-1: status=200 rtt_ms=32 bytes=1857\n2026-10-12 04:50:50 INFO proxy-2: status=200 rtt_ms=8 bytes=1874\n2026-10-12 04:51:03 INFO proxy-3: status=200 rtt_ms=9 bytes=1891\n2026-10-12 04:52:16 INFO proxy-4: status=200 rtt_ms=10 bytes=1908\n2026-10-12 04:53:29 INFO proxy-5: status=200 rtt_ms=11 bytes=1925\n2026-10-12 04:54:42 INFO proxy-0: status=200 rtt_ms=12 bytes=1942\n2026-10-12 04:55:55 INFO proxy-1: status=200 rtt_ms=13 bytes=1959\n2026-10-12 04:56:08 INFO proxy-2: status=200 rtt_ms=14 bytes=1976\n2026-10-12 04:57:21 INFO proxy-3: status=200 rtt_ms=15 bytes=1993\n2026-10-12 04:58:34 INFO proxy-4: status=200 rtt_ms=16 bytes=2010\n2026-10-12 04:59:47 INFO proxy-5: status=200 rtt_ms=17 bytes=2027\n2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=18 bytes=2044\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=19 bytes=2061\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=20 bytes=2078\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=21 bytes=2095\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=22 bytes=2112\n2026-10-12 04:05:05 INFO proxy-5: status=200 rtt_ms=23 bytes=2129\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=24 bytes=2146\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=25 bytes=2163\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=26 bytes=2180\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=27 bytes=2197\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=28 bytes=2214\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=29 bytes=2231\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=30 bytes=2248\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=31 bytes=2265\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=32 bytes=2282\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=8 bytes=2299\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=9 bytes=2316\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=10 bytes=2333\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=11 bytes=2350\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=12 bytes=2367\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=13 bytes=2384\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=14 bytes=2401\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=15 bytes=2418\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=16 bytes=2435\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=17 bytes=2452\n2026-10-12 04:25:00 ERROR db-replica-3: checksum mismatch on shard 3, replication halted\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=19 bytes=2486\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=20 bytes=2503\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=21 bytes=2520\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=22 bytes=2537"
+    },
+    {
+      "degraded": {
+        "type": "noul",
+        "instructions": "Is any database replica halted or corrupted?"
+      }
+    }
+  ],
+  [
+    {
+      "cluster_log": "2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=8 bytes=1024\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=9 bytes=1041\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=10 bytes=1058\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=11 bytes=1075\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=12 bytes=1092\n2026-10-12 04:05:00 ERROR db-replica-4: checksum mismatch on shard 4, replication halted\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=14 bytes=1126\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=15 bytes=1143\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=16 bytes=1160\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=17 bytes=1177\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=18 bytes=1194\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=19 bytes=1211\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=20 bytes=1228\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=21 bytes=1245\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=22 bytes=1262\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=23 bytes=1279\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=24 bytes=1296\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=25 bytes=1313\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=26 bytes=1330\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=27 bytes=1347\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=28 bytes=1364\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=29 bytes=1381\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=30 bytes=1398\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=31 bytes=1415\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=32 bytes=1432\n2026-10-12 04:25:25 INFO proxy-1: status=200 rtt_ms=8 bytes=1449\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=9 bytes=1466\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=10 bytes=1483\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=11 bytes=1500\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=12 bytes=1517\n2026-10-12 04:30:30 INFO proxy-0: status=200 rtt_ms=13 bytes=1534\n2026-10-12 04:31:43 INFO proxy-1: status=200 rtt_ms=14 bytes=1551\n2026-10-12 04:32:56 INFO proxy-2: status=200 rtt_ms=15 bytes=1568\n2026-10-12 04:33:09 INFO proxy-3: status=200 rtt_ms=16 bytes=1585\n2026-10-12 04:34:22 INFO proxy-4: status=200 rtt_ms=17 bytes=1602\n2026-10-12 04:35:35 INFO proxy-5: status=200 rtt_ms=18 bytes=1619\n2026-10-12 04:36:48 INFO proxy-0: status=200 rtt_ms=19 bytes=1636\n2026-10-12 04:37:01 INFO proxy-1: status=200 rtt_ms=20 bytes=1653\n2026-10-12 04:38:14 INFO proxy-2: status=200 rtt_ms=21 bytes=1670\n2026-10-12 04:39:27 INFO proxy-3: status=200 rtt_ms=22 bytes=1687\n2026-10-12 04:40:40 INFO proxy-4: status=200 rtt_ms=23 bytes=1704\n2026-10-12 04:41:53 INFO proxy-5: status=200 rtt_ms=24 bytes=1721\n2026-10-12 04:42:06 INFO proxy-0: status=200 rtt_ms=25 bytes=1738\n2026-10-12 04:43:19 INFO proxy-1: status=200 rtt_ms=26 bytes=1755\n2026-10-12 04:44:32 INFO proxy-2: status=200 rtt_ms=27 bytes=1772\n2026-10-12 04:45:45 INFO proxy-3: status=200 rtt_ms=28 bytes=1789\n2026-10-12 04:46:58 INFO proxy-4: status=200 rtt_ms=29 bytes=1806\n2026-10-12 04:47:11 INFO proxy-5: status=200 rtt_ms=30 bytes=1823\n2026-10-12 04:48:24 INFO proxy-0: status=200 rtt_ms=31 bytes=1840\n2026-10-12 04:49:37 INFO proxy-1: status=200 rtt_ms=32 bytes=1857\n2026-10-12 04:50:50 INFO proxy-2: status=200 rtt_ms=8 bytes=1874\n2026-10-12 04:51:03 INFO proxy-3: status=200 rtt_ms=9 bytes=1891\n2026-10-12 04:52:16 INFO proxy-4: status=200 rtt_ms=10 bytes=1908\n2026-10-12 04:53:29 INFO proxy-5: status=200 rtt_ms=11 bytes=1925\n2026-10-12 04:54:42 INFO proxy-0: status=200 rtt_ms=12 bytes=1942\n2026-10-12 04:55:55 INFO proxy-1: status=200 rtt_ms=13 bytes=1959\n2026-10-12 04:56:08 INFO proxy-2: status=200 rtt_ms=14 bytes=1976\n2026-10-12 04:57:21 INFO proxy-3: status=200 rtt_ms=15 bytes=1993\n2026-10-12 04:58:34 INFO proxy-4: status=200 rtt_ms=16 bytes=2010\n2026-10-12 04:59:47 INFO proxy-5: status=200 rtt_ms=17 bytes=2027\n2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=18 bytes=2044\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=19 bytes=2061\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=20 bytes=2078\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=21 bytes=2095\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=22 bytes=2112\n2026-10-12 04:05:05 INFO proxy-5: status=200 rtt_ms=23 bytes=2129\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=24 bytes=2146\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=25 bytes=2163\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=26 bytes=2180\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=27 bytes=2197\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=28 bytes=2214\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=29 bytes=2231\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=30 bytes=2248\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=31 bytes=2265\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=32 bytes=2282\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=8 bytes=2299\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=9 bytes=2316\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=10 bytes=2333\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=11 bytes=2350\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=12 bytes=2367\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=13 bytes=2384\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=14 bytes=2401\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=15 bytes=2418\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=16 bytes=2435\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=17 bytes=2452\n2026-10-12 04:25:25 INFO proxy-1: status=200 rtt_ms=18 bytes=2469\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=19 bytes=2486\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=20 bytes=2503\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=21 bytes=2520\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=22 bytes=2537"
+    },
+    {
+      "degraded": {
+        "type": "noul",
+        "instructions": "Is any database replica halted or corrupted?"
+      }
+    }
+  ],
+  [
+    {
+      "cluster_log": "2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=8 bytes=1024\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=9 bytes=1041\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=10 bytes=1058\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=11 bytes=1075\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=12 bytes=1092\n2026-10-12 04:05:05 INFO proxy-5: status=200 rtt_ms=13 bytes=1109\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=14 bytes=1126\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=15 bytes=1143\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=16 bytes=1160\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=17 bytes=1177\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=18 bytes=1194\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=19 bytes=1211\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=20 bytes=1228\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=21 bytes=1245\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=22 bytes=1262\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=23 bytes=1279\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=24 bytes=1296\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=25 bytes=1313\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=26 bytes=1330\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=27 bytes=1347\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=28 bytes=1364\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=29 bytes=1381\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=30 bytes=1398\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=31 bytes=1415\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=32 bytes=1432\n2026-10-12 04:25:00 ERROR db-replica-5: checksum mismatch on shard 5, replication halted\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=9 bytes=1466\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=10 bytes=1483\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=11 bytes=1500\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=12 bytes=1517\n2026-10-12 04:30:30 INFO proxy-0: status=200 rtt_ms=13 bytes=1534\n2026-10-12 04:31:43 INFO proxy-1: status=200 rtt_ms=14 bytes=1551\n2026-10-12 04:32:56 INFO proxy-2: status=200 rtt_ms=15 bytes=1568\n2026-10-12 04:33:09 INFO proxy-3: status=200 rtt_ms=16 bytes=1585\n2026-10-12 04:34:22 INFO proxy-4: status=200 rtt_ms=17 bytes=1602\n2026-10-12 04:35:35 INFO proxy-5: status=200 rtt_ms=18 bytes=1619\n2026-10-12 04:36:48 INFO proxy-0: status=200 rtt_ms=19 bytes=1636\n2026-10-12 04:37:01 INFO proxy-1: status=200 rtt_ms=20 bytes=1653\n2026-10-12 04:38:14 INFO proxy-2: status=200 rtt_ms=21 bytes=1670\n2026-10-12 04:39:27 INFO proxy-3: status=200 rtt_ms=22 bytes=1687\n2026-10-12 04:40:40 INFO proxy-4: status=200 rtt_ms=23 bytes=1704\n2026-10-12 04:41:53 INFO proxy-5: status=200 rtt_ms=24 bytes=1721\n2026-10-12 04:42:06 INFO proxy-0: status=200 rtt_ms=25 bytes=1738\n2026-10-12 04:43:19 INFO proxy-1: status=200 rtt_ms=26 bytes=1755\n2026-10-12 04:44:32 INFO proxy-2: status=200 rtt_ms=27 bytes=1772\n2026-10-12 04:45:45 INFO proxy-3: status=200 rtt_ms=28 bytes=1789\n2026-10-12 04:46:58 INFO proxy-4: status=200 rtt_ms=29 bytes=1806\n2026-10-12 04:47:11 INFO proxy-5: status=200 rtt_ms=30 bytes=1823\n2026-10-12 04:48:24 INFO proxy-0: status=200 rtt_ms=31 bytes=1840\n2026-10-12 04:49:37 INFO proxy-1: status=200 rtt_ms=32 bytes=1857\n2026-10-12 04:50:50 INFO proxy-2: status=200 rtt_ms=8 bytes=1874\n2026-10-12 04:51:03 INFO proxy-3: status=200 rtt_ms=9 bytes=1891\n2026-10-12 04:52:16 INFO proxy-4: status=200 rtt_ms=10 bytes=1908\n2026-10-12 04:53:29 INFO proxy-5: status=200 rtt_ms=11 bytes=1925\n2026-10-12 04:54:42 INFO proxy-0: status=200 rtt_ms=12 bytes=1942\n2026-10-12 04:55:55 INFO proxy-1: status=200 rtt_ms=13 bytes=1959\n2026-10-12 04:56:08 INFO proxy-2: status=200 rtt_ms=14 bytes=1976\n2026-10-12 04:57:21 INFO proxy-3: status=200 rtt_ms=15 bytes=1993\n2026-10-12 04:58:34 INFO proxy-4: status=200 rtt_ms=16 bytes=2010\n2026-10-12 04:59:47 INFO proxy-5: status=200 rtt_ms=17 bytes=2027\n2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=18 bytes=2044\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=19 bytes=2061\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=20 bytes=2078\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=21 bytes=2095\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=22 bytes=2112\n2026-10-12 04:05:05 INFO proxy-5: status=200 rtt_ms=23 bytes=2129\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=24 bytes=2146\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=25 bytes=2163\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=26 bytes=2180\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=27 bytes=2197\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=28 bytes=2214\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=29 bytes=2231\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=30 bytes=2248\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=31 bytes=2265\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=32 bytes=2282\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=8 bytes=2299\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=9 bytes=2316\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=10 bytes=2333\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=11 bytes=2350\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=12 bytes=2367\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=13 bytes=2384\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=14 bytes=2401\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=15 bytes=2418\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=16 bytes=2435\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=17 bytes=2452\n2026-10-12 04:25:25 INFO proxy-1: status=200 rtt_ms=18 bytes=2469\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=19 bytes=2486\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=20 bytes=2503\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=21 bytes=2520\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=22 bytes=2537"
+    },
+    {
+      "degraded": {
+        "type": "noul",
+        "instructions": "Is any database replica halted or corrupted?"
+      }
+    }
+  ],
+  [
+    {
+      "cluster_log": "2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=8 bytes=1024\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=9 bytes=1041\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=10 bytes=1058\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=11 bytes=1075\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=12 bytes=1092\n2026-10-12 04:05:05 INFO proxy-5: status=200 rtt_ms=13 bytes=1109\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=14 bytes=1126\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=15 bytes=1143\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=16 bytes=1160\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=17 bytes=1177\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=18 bytes=1194\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=19 bytes=1211\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=20 bytes=1228\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=21 bytes=1245\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=22 bytes=1262\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=23 bytes=1279\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=24 bytes=1296\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=25 bytes=1313\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=26 bytes=1330\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=27 bytes=1347\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=28 bytes=1364\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=29 bytes=1381\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=30 bytes=1398\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=31 bytes=1415\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=32 bytes=1432\n2026-10-12 04:25:25 INFO proxy-1: status=200 rtt_ms=8 bytes=1449\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=9 bytes=1466\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=10 bytes=1483\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=11 bytes=1500\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=12 bytes=1517\n2026-10-12 04:30:30 INFO proxy-0: status=200 rtt_ms=13 bytes=1534\n2026-10-12 04:31:43 INFO proxy-1: status=200 rtt_ms=14 bytes=1551\n2026-10-12 04:32:56 INFO proxy-2: status=200 rtt_ms=15 bytes=1568\n2026-10-12 04:33:09 INFO proxy-3: status=200 rtt_ms=16 bytes=1585\n2026-10-12 04:34:22 INFO proxy-4: status=200 rtt_ms=17 bytes=1602\n2026-10-12 04:35:35 INFO proxy-5: status=200 rtt_ms=18 bytes=1619\n2026-10-12 04:36:48 INFO proxy-0: status=200 rtt_ms=19 bytes=1636\n2026-10-12 04:37:01 INFO proxy-1: status=200 rtt_ms=20 bytes=1653\n2026-10-12 04:38:14 INFO proxy-2: status=200 rtt_ms=21 bytes=1670\n2026-10-12 04:39:27 INFO proxy-3: status=200 rtt_ms=22 bytes=1687\n2026-10-12 04:40:40 INFO proxy-4: status=200 rtt_ms=23 bytes=1704\n2026-10-12 04:41:53 INFO proxy-5: status=200 rtt_ms=24 bytes=1721\n2026-10-12 04:42:06 INFO proxy-0: status=200 rtt_ms=25 bytes=1738\n2026-10-12 04:43:19 INFO proxy-1: status=200 rtt_ms=26 bytes=1755\n2026-10-12 04:44:32 INFO proxy-2: status=200 rtt_ms=27 bytes=1772\n2026-10-12 04:45:45 INFO proxy-3: status=200 rtt_ms=28 bytes=1789\n2026-10-12 04:46:58 INFO proxy-4: status=200 rtt_ms=29 bytes=1806\n2026-10-12 04:47:11 INFO proxy-5: status=200 rtt_ms=30 bytes=1823\n2026-10-12 04:48:24 INFO proxy-0: status=200 rtt_ms=31 bytes=1840\n2026-10-12 04:49:37 INFO proxy-1: status=200 rtt_ms=32 bytes=1857\n2026-10-12 04:50:50 INFO proxy-2: status=200 rtt_ms=8 bytes=1874\n2026-10-12 04:51:03 INFO proxy-3: status=200 rtt_ms=9 bytes=1891\n2026-10-12 04:52:16 INFO proxy-4: status=200 rtt_ms=10 bytes=1908\n2026-10-12 04:53:29 INFO proxy-5: status=200 rtt_ms=11 bytes=1925\n2026-10-12 04:54:42 INFO proxy-0: status=200 rtt_ms=12 bytes=1942\n2026-10-12 04:55:00 ERROR db-replica-6: checksum mismatch on shard 6, replication halted\n2026-10-12 04:56:08 INFO proxy-2: status=200 rtt_ms=14 bytes=1976\n2026-10-12 04:57:21 INFO proxy-3: status=200 rtt_ms=15 bytes=1993\n2026-10-12 04:58:34 INFO proxy-4: status=200 rtt_ms=16 bytes=2010\n2026-10-12 04:59:47 INFO proxy-5: status=200 rtt_ms=17 bytes=2027\n2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=18 bytes=2044\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=19 bytes=2061\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=20 bytes=2078\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=21 bytes=2095\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=22 bytes=2112\n2026-10-12 04:05:05 INFO proxy-5: status=200 rtt_ms=23 bytes=2129\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=24 bytes=2146\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=25 bytes=2163\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=26 bytes=2180\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=27 bytes=2197\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=28 bytes=2214\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=29 bytes=2231\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=30 bytes=2248\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=31 bytes=2265\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=32 bytes=2282\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=8 bytes=2299\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=9 bytes=2316\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=10 bytes=2333\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=11 bytes=2350\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=12 bytes=2367\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=13 bytes=2384\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=14 bytes=2401\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=15 bytes=2418\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=16 bytes=2435\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=17 bytes=2452\n2026-10-12 04:25:25 INFO proxy-1: status=200 rtt_ms=18 bytes=2469\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=19 bytes=2486\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=20 bytes=2503\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=21 bytes=2520\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=22 bytes=2537"
+    },
+    {
+      "degraded": {
+        "type": "noul",
+        "instructions": "Is any database replica halted or corrupted?"
+      }
+    }
+  ],
+  [
+    {
+      "cluster_log": "2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=8 bytes=1024\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=9 bytes=1041\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=10 bytes=1058\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=11 bytes=1075\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=12 bytes=1092\n2026-10-12 04:05:05 INFO proxy-5: status=200 rtt_ms=13 bytes=1109\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=14 bytes=1126\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=15 bytes=1143\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=16 bytes=1160\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=17 bytes=1177\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=18 bytes=1194\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=19 bytes=1211\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=20 bytes=1228\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=21 bytes=1245\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=22 bytes=1262\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=23 bytes=1279\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=24 bytes=1296\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=25 bytes=1313\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=26 bytes=1330\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=27 bytes=1347\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=28 bytes=1364\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=29 bytes=1381\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=30 bytes=1398\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=31 bytes=1415\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=32 bytes=1432\n2026-10-12 04:25:25 INFO proxy-1: status=200 rtt_ms=8 bytes=1449\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=9 bytes=1466\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=10 bytes=1483\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=11 bytes=1500\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=12 bytes=1517\n2026-10-12 04:30:30 INFO proxy-0: status=200 rtt_ms=13 bytes=1534\n2026-10-12 04:31:43 INFO proxy-1: status=200 rtt_ms=14 bytes=1551\n2026-10-12 04:32:56 INFO proxy-2: status=200 rtt_ms=15 bytes=1568\n2026-10-12 04:33:09 INFO proxy-3: status=200 rtt_ms=16 bytes=1585\n2026-10-12 04:34:22 INFO proxy-4: status=200 rtt_ms=17 bytes=1602\n2026-10-12 04:35:35 INFO proxy-5: status=200 rtt_ms=18 bytes=1619\n2026-10-12 04:36:48 INFO proxy-0: status=200 rtt_ms=19 bytes=1636\n2026-10-12 04:37:01 INFO proxy-1: status=200 rtt_ms=20 bytes=1653\n2026-10-12 04:38:14 INFO proxy-2: status=200 rtt_ms=21 bytes=1670\n2026-10-12 04:39:27 INFO proxy-3: status=200 rtt_ms=22 bytes=1687\n2026-10-12 04:40:40 INFO proxy-4: status=200 rtt_ms=23 bytes=1704\n2026-10-12 04:41:53 INFO proxy-5: status=200 rtt_ms=24 bytes=1721\n2026-10-12 04:42:06 INFO proxy-0: status=200 rtt_ms=25 bytes=1738\n2026-10-12 04:43:19 INFO proxy-1: status=200 rtt_ms=26 bytes=1755\n2026-10-12 04:44:32 INFO proxy-2: status=200 rtt_ms=27 bytes=1772\n2026-10-12 04:45:45 INFO proxy-3: status=200 rtt_ms=28 bytes=1789\n2026-10-12 04:46:58 INFO proxy-4: status=200 rtt_ms=29 bytes=1806\n2026-10-12 04:47:11 INFO proxy-5: status=200 rtt_ms=30 bytes=1823\n2026-10-12 04:48:24 INFO proxy-0: status=200 rtt_ms=31 bytes=1840\n2026-10-12 04:49:37 INFO proxy-1: status=200 rtt_ms=32 bytes=1857\n2026-10-12 04:50:50 INFO proxy-2: status=200 rtt_ms=8 bytes=1874\n2026-10-12 04:51:03 INFO proxy-3: status=200 rtt_ms=9 bytes=1891\n2026-10-12 04:52:16 INFO proxy-4: status=200 rtt_ms=10 bytes=1908\n2026-10-12 04:53:29 INFO proxy-5: status=200 rtt_ms=11 bytes=1925\n2026-10-12 04:54:42 INFO proxy-0: status=200 rtt_ms=12 bytes=1942\n2026-10-12 04:55:55 INFO proxy-1: status=200 rtt_ms=13 bytes=1959\n2026-10-12 04:56:08 INFO proxy-2: status=200 rtt_ms=14 bytes=1976\n2026-10-12 04:57:21 INFO proxy-3: status=200 rtt_ms=15 bytes=1993\n2026-10-12 04:58:34 INFO proxy-4: status=200 rtt_ms=16 bytes=2010\n2026-10-12 04:59:47 INFO proxy-5: status=200 rtt_ms=17 bytes=2027\n2026-10-12 04:00:00 INFO proxy-0: status=200 rtt_ms=18 bytes=2044\n2026-10-12 04:01:13 INFO proxy-1: status=200 rtt_ms=19 bytes=2061\n2026-10-12 04:02:26 INFO proxy-2: status=200 rtt_ms=20 bytes=2078\n2026-10-12 04:03:39 INFO proxy-3: status=200 rtt_ms=21 bytes=2095\n2026-10-12 04:04:52 INFO proxy-4: status=200 rtt_ms=22 bytes=2112\n2026-10-12 04:05:05 INFO proxy-5: status=200 rtt_ms=23 bytes=2129\n2026-10-12 04:06:18 INFO proxy-0: status=200 rtt_ms=24 bytes=2146\n2026-10-12 04:07:31 INFO proxy-1: status=200 rtt_ms=25 bytes=2163\n2026-10-12 04:08:44 INFO proxy-2: status=200 rtt_ms=26 bytes=2180\n2026-10-12 04:09:57 INFO proxy-3: status=200 rtt_ms=27 bytes=2197\n2026-10-12 04:10:10 INFO proxy-4: status=200 rtt_ms=28 bytes=2214\n2026-10-12 04:11:23 INFO proxy-5: status=200 rtt_ms=29 bytes=2231\n2026-10-12 04:12:36 INFO proxy-0: status=200 rtt_ms=30 bytes=2248\n2026-10-12 04:13:49 INFO proxy-1: status=200 rtt_ms=31 bytes=2265\n2026-10-12 04:14:02 INFO proxy-2: status=200 rtt_ms=32 bytes=2282\n2026-10-12 04:15:15 INFO proxy-3: status=200 rtt_ms=8 bytes=2299\n2026-10-12 04:16:28 INFO proxy-4: status=200 rtt_ms=9 bytes=2316\n2026-10-12 04:17:41 INFO proxy-5: status=200 rtt_ms=10 bytes=2333\n2026-10-12 04:18:54 INFO proxy-0: status=200 rtt_ms=11 bytes=2350\n2026-10-12 04:19:07 INFO proxy-1: status=200 rtt_ms=12 bytes=2367\n2026-10-12 04:20:20 INFO proxy-2: status=200 rtt_ms=13 bytes=2384\n2026-10-12 04:21:33 INFO proxy-3: status=200 rtt_ms=14 bytes=2401\n2026-10-12 04:22:46 INFO proxy-4: status=200 rtt_ms=15 bytes=2418\n2026-10-12 04:23:59 INFO proxy-5: status=200 rtt_ms=16 bytes=2435\n2026-10-12 04:24:12 INFO proxy-0: status=200 rtt_ms=17 bytes=2452\n2026-10-12 04:25:00 ERROR db-replica-7: checksum mismatch on shard 7, replication halted\n2026-10-12 04:26:38 INFO proxy-2: status=200 rtt_ms=19 bytes=2486\n2026-10-12 04:27:51 INFO proxy-3: status=200 rtt_ms=20 bytes=2503\n2026-10-12 04:28:04 INFO proxy-4: status=200 rtt_ms=21 bytes=2520\n2026-10-12 04:29:17 INFO proxy-5: status=200 rtt_ms=22 bytes=2537"
+    },
+    {
+      "degraded": {
+        "type": "noul",
+        "instructions": "Is any database replica halted or corrupted?"
+      }
+    }
+  ],
+  [
+    {
+      "problem": "C++: int* p = new int[10]; delete p;"
+    },
+    {
+      "verdict": {
+        "type": "noul",
+        "instructions": "Does this mismatch new[] with scalar delete causing undefined behavior?"
+      }
+    }
+  ],
+  [
+    {
+      "problem": "Rust: let s1 = String::from(\"hi\"); let s2 = s1; println!(\"{}\", s1);"
+    },
+    {
+      "verdict": {
+        "type": "noul",
+        "instructions": "Will this Rust snippet fail to compile due to a moved value?"
+      }
+    }
+  ],
+  [
+    {
+      "problem": "A fair coin is flipped 3 times. Given the first flip is Heads, what is P(all 3 Heads) = 1/4?"
+    },
+    {
+      "verdict": {
+        "type": "noul",
+        "instructions": "Is 1/4 the correct conditional probability?"
+      }
+    }
+  ],
+  [
+    {
+      "problem": "Hash table with load factor 0.99 and linear probing."
+    },
+    {
+      "verdict": {
+        "type": "noul",
+        "instructions": "Will average unsuccessful lookup probes stay O(1) with tiny constant?"
+      }
+    }
+  ],
+  [
+    {
+      "problem": "Gradient accumulation over 4 microbatches with BatchNorm vs LayerNorm."
+    },
+    {
+      "verdict": {
+        "type": "noul",
+        "instructions": "Does LayerNorm match full-batch statistics identically under gradient accumulation?"
+      }
+    }
+  ],
+  [
+    {
+      "problem": "Floating point: (1e16 + 1.0) - 1e16 in IEEE-754 float64."
+    },
+    {
+      "verdict": {
+        "type": "noul",
+        "instructions": "Does this evaluate to 0.0 due to catastrophic cancellation / precision loss?"
+      }
+    }
+  ],
+  [
+    {
+      "problem": "Distributed lock implemented solely with Redis SETNX without TTL."
+    },
+    {
+      "verdict": {
+        "type": "noul",
+        "instructions": "Can a crashed client hold the lock forever?"
+      }
+    }
+  ],
+  [
+    {
+      "problem": "Attention complexity O(L^2 d) vs linear attention O(L d^2) when L=128k, d=128."
+    },
+    {
+      "verdict": {
+        "type": "noul",
+        "instructions": "Is linear attention asymptotically cheaper in FLOPs at this sequence length?"
+      }
+    }
+  ]
+]

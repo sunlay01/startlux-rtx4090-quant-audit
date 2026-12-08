@@ -1,0 +1,12 @@
+# Exclude upstream cloned repositories (referenced via patches/ & README)
+StartLux-Decision/
+StartLux-Prism/
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+*.pt
+*.gguf
+*.imatrix
+.venv/

@@ -1,0 +1,12 @@
+startlux3: 891 prompt tokens -> 361 computed (bucket 384), 3 reads; run() 15.62 ms, graph replay 15.10 ms
+eager kernel time 15.33 ms in 400 kernels
+    12.398 ms  80.9%  x 129  _w8a8_kernel
+     0.975 ms   6.4%  x  48  _hrec_kernel
+     0.386 ms   2.5%  x  24  _output_kernel
+     0.356 ms   2.3%  x  24  _intra_kernel
+     0.299 ms   2.0%  x   8  _tree_attention_kernel
+     0.260 ms   1.7%  x  65  _norm_q8_kernel
+     0.233 ms   1.5%  x  32  _swiglu_q8_kernel
+     0.172 ms   1.1%  x  24  _conv_prep_kernel
+     0.138 ms   0.9%  x  24  _gated_norm_q8_kernel
+     0.062 ms   0.4%  x   9  _qkv_norm_rope_kernel

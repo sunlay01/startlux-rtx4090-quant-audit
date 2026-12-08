@@ -1,0 +1,420 @@
+M=  64 N=12352 K= 2560 live=  64 cfg=0 stages=3: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=0 stages=4: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=1 stages=3: bf16 3.9e-03, fp32 add 2.5e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=1 stages=4: bf16 3.9e-03, fp32 add 2.5e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=2 stages=3: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=2 stages=4: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=3 stages=3: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=3 stages=4: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=4 stages=3: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=4 stages=4: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=5 stages=3: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=5 stages=4: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=6 stages=3: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=6 stages=4: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=7 stages=3: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=7 stages=4: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=8 stages=3: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=8 stages=4: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=9 stages=3: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=9 stages=4: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=10 stages=3: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=10 stages=4: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=11 stages=3: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=11 stages=4: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=12 stages=3: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=12 stages=4: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 2560 live=  64 cfg=13 stages=3: bf16 3.9e-03, fp32 add 2.6e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=0 stages=3: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=0 stages=4: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=1 stages=3: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=1 stages=4: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=2 stages=3: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=2 stages=4: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=3 stages=3: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=3 stages=4: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=4 stages=3: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=4 stages=4: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=5 stages=3: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=5 stages=4: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=6 stages=3: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=6 stages=4: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=7 stages=3: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=7 stages=4: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=8 stages=3: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=8 stages=4: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=9 stages=3: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=9 stages=4: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=10 stages=3: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=10 stages=4: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=11 stages=3: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=11 stages=4: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=12 stages=3: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=12 stages=4: bf16 3.9e-03, fp32 add 5.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 2560 K= 9216 live=  77 cfg=13 stages=3: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=0 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=0 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=1 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=1 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=2 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=2 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=3 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=3 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=4 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=4 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=5 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=5 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=6 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=6 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=7 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=7 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=8 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=8 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=9 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=9 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=10 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=10 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=11 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=11 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=12 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=12 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=18432 K= 2560 live= 361 cfg=13 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=0 stages=3: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=0 stages=4: bf16 3.9e-03, fp32 add 1.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=1 stages=3: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=1 stages=4: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=2 stages=3: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=2 stages=4: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=3 stages=3: bf16 3.9e-03, fp32 add 1.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=3 stages=4: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=4 stages=3: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=4 stages=4: bf16 3.9e-03, fp32 add 1.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=5 stages=3: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=5 stages=4: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=6 stages=3: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=6 stages=4: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=7 stages=3: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=7 stages=4: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=8 stages=3: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=8 stages=4: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=9 stages=3: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=9 stages=4: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=10 stages=3: bf16 3.9e-03, fp32 add 1.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=10 stages=4: bf16 3.9e-03, fp32 add 1.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=11 stages=3: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=11 stages=4: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=12 stages=3: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=12 stages=4: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   1 N= 8192 K= 2560 live=   1 cfg=13 stages=3: bf16 3.9e-03, fp32 add 1.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=0 stages=3: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=0 stages=4: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=1 stages=3: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=1 stages=4: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=2 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=2 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=3 stages=3: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=3 stages=4: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=4 stages=3: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=4 stages=4: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=5 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=5 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=6 stages=3: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=6 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=7 stages=3: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=7 stages=4: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=8 stages=3: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=8 stages=4: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=9 stages=3: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=9 stages=4: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=10 stages=3: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=10 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=11 stages=3: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=11 stages=4: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=12 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=12 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 2560 K= 4096 live= 256 cfg=13 stages=3: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=0 stages=3: bf16 3.6e-03, fp32 add 9.6e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=0 stages=4: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=1 stages=3: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=1 stages=4: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=2 stages=3: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=2 stages=4: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=3 stages=3: bf16 3.6e-03, fp32 add 9.6e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=3 stages=4: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=4 stages=3: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=4 stages=4: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=5 stages=3: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=5 stages=4: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=6 stages=3: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=6 stages=4: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=7 stages=3: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=7 stages=4: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=8 stages=3: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=8 stages=4: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=9 stages=3: bf16 3.6e-03, fp32 add 9.6e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=9 stages=4: bf16 3.6e-03, fp32 add 9.6e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=10 stages=3: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=10 stages=4: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=11 stages=3: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=11 stages=4: bf16 3.6e-03, fp32 add 9.6e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=12 stages=3: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=12 stages=4: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=   8 N=  128 K=  256 live=   3 cfg=13 stages=3: bf16 3.6e-03, fp32 add 8.7e-06, stream-K 3.6e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=0 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=0 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=1 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=1 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=2 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=2 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=3 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=3 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=4 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=4 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=5 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=5 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=6 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=6 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=7 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=7 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=8 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=8 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=9 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=9 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=10 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=10 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=11 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=11 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=12 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=12 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=2048 N=18432 K= 2560 live=1999 cfg=13 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=0 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=0 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=1 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=1 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=2 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=2 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=3 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=3 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=4 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=4 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=5 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=5 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=6 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=6 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=7 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=7 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=8 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=8 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=9 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=9 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=10 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=10 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=11 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=11 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=12 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=12 stages=4: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=12352 K= 4096 live=  64 cfg=13 stages=3: bf16 3.9e-03, fp32 add 2.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=0 stages=3: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=0 stages=4: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=1 stages=3: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=1 stages=4: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=2 stages=3: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=2 stages=4: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=3 stages=3: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=3 stages=4: bf16 3.9e-03, fp32 add 3.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=4 stages=3: bf16 3.9e-03, fp32 add 3.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=4 stages=4: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=5 stages=3: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=5 stages=4: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=6 stages=3: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=6 stages=4: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=7 stages=3: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=7 stages=4: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=8 stages=3: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=8 stages=4: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=9 stages=3: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=9 stages=4: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=10 stages=3: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=10 stages=4: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=11 stages=3: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=11 stages=4: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=12 stages=3: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=12 stages=4: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 4096 K=12288 live=  77 cfg=13 stages=3: bf16 3.9e-03, fp32 add 6.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=0 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=0 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=1 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=1 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=2 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=2 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=3 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=3 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=4 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=4 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=5 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=5 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=6 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=6 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=7 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=7 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=8 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=8 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=9 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=9 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=10 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=10 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=11 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=11 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=12 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=12 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=24576 K= 4096 live= 361 cfg=13 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=0 stages=3: bf16 3.9e-03, fp32 add 3.7e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=0 stages=4: bf16 3.9e-03, fp32 add 3.7e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=1 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=1 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=2 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=2 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=3 stages=3: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=3 stages=4: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=4 stages=3: bf16 3.9e-03, fp32 add 3.7e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=4 stages=4: bf16 3.9e-03, fp32 add 3.7e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=5 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=5 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=6 stages=3: bf16 3.9e-03, fp32 add 3.7e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=6 stages=4: bf16 3.9e-03, fp32 add 3.7e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=7 stages=3: bf16 3.9e-03, fp32 add 3.7e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=7 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=8 stages=3: bf16 3.9e-03, fp32 add 3.7e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=8 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=9 stages=3: bf16 3.9e-03, fp32 add 3.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=9 stages=4: bf16 3.9e-03, fp32 add 3.7e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=10 stages=3: bf16 3.9e-03, fp32 add 3.7e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=10 stages=4: bf16 3.9e-03, fp32 add 3.7e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=11 stages=3: bf16 3.9e-03, fp32 add 3.7e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=11 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=12 stages=3: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=12 stages=4: bf16 3.9e-03, fp32 add 3.4e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 4096 K= 4096 live= 256 cfg=13 stages=3: bf16 3.9e-03, fp32 add 3.7e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=0 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=0 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=1 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=1 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=2 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=2 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=3 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=3 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=4 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=4 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=5 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=5 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=6 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=6 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=7 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=7 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=8 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=8 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=9 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=9 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=10 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=10 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=11 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=11 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=12 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=12 stages=4: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M=  64 N=16480 K= 5120 live=  64 cfg=13 stages=3: bf16 3.9e-03, fp32 add 4.1e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=0 stages=3: bf16 3.9e-03, fp32 add 9.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=0 stages=4: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=1 stages=3: bf16 3.9e-03, fp32 add 9.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=1 stages=4: bf16 3.9e-03, fp32 add 9.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=2 stages=3: bf16 3.9e-03, fp32 add 9.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=2 stages=4: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=3 stages=3: bf16 3.9e-03, fp32 add 9.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=3 stages=4: bf16 3.9e-03, fp32 add 9.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=4 stages=3: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=4 stages=4: bf16 3.9e-03, fp32 add 4.3e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=5 stages=3: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=5 stages=4: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=6 stages=3: bf16 3.9e-03, fp32 add 9.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=6 stages=4: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=7 stages=3: bf16 3.9e-03, fp32 add 9.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=7 stages=4: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=8 stages=3: bf16 3.9e-03, fp32 add 9.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=8 stages=4: bf16 3.9e-03, fp32 add 9.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=9 stages=3: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=9 stages=4: bf16 3.9e-03, fp32 add 9.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=10 stages=3: bf16 3.9e-03, fp32 add 9.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=10 stages=4: bf16 3.9e-03, fp32 add 9.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=11 stages=3: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=11 stages=4: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=12 stages=3: bf16 3.9e-03, fp32 add 4.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=12 stages=4: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 100 N= 5120 K=17408 live=  77 cfg=13 stages=3: bf16 3.9e-03, fp32 add 5.2e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=0 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=0 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=1 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=1 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=2 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=2 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=3 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=3 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=4 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=4 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=5 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=5 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=6 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=6 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=7 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=7 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=8 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=8 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=9 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=9 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=10 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=10 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=11 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=11 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=12 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=12 stages=4: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 384 N=34816 K= 5120 live= 361 cfg=13 stages=3: bf16 3.9e-03, fp32 add 5.0e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=0 stages=3: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=0 stages=4: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=1 stages=3: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=1 stages=4: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=2 stages=3: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=2 stages=4: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=3 stages=3: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=3 stages=4: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=4 stages=3: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=4 stages=4: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=5 stages=3: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=5 stages=4: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=6 stages=3: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=6 stages=4: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=7 stages=3: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=7 stages=4: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=8 stages=3: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=8 stages=4: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=9 stages=3: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=9 stages=4: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=10 stages=3: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=10 stages=4: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=11 stages=3: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=11 stages=4: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=12 stages=3: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=12 stages=4: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+M= 256 N= 5120 K= 6144 live= 256 cfg=13 stages=3: bf16 3.9e-03, fp32 add 3.8e-05, stream-K 3.9e-03, bits = Triton  ok
+graph replay, live=  1: stream-K rel err 3.9e-03  ok
+graph replay, live= 97: stream-K rel err 3.9e-03  ok
+graph replay, live=128: stream-K rel err 3.9e-03  ok
+graph replay, live=129: stream-K rel err 3.9e-03  ok
+graph replay, live=300: stream-K rel err 3.9e-03  ok
+graph replay, live=384: stream-K rel err 3.9e-03  ok
+tp 2: M=  64 N= 5120 K/tp= 3072 live=  64: 82 int32 kernels, rank sums folded = one GPU (exact sums, the Triton residual add bits)  ok
+tp 4: M=  64 N= 5120 K/tp= 1536 live=  64: 82 int32 kernels, rank sums folded = one GPU (exact sums, the Triton residual add bits)  ok
+tp 2: M= 100 N= 5120 K/tp= 8704 live=  77: 82 int32 kernels, rank sums folded = one GPU (exact sums, the Triton residual add bits)  ok
+tp 4: M= 100 N= 5120 K/tp= 4352 live=  77: 75 int32 kernels, rank sums folded = one GPU (exact sums, the Triton residual add bits)  ok
+tp 2: M=   8 N= 5120 K/tp= 3072 live=   3: 82 int32 kernels, rank sums folded = one GPU (exact sums, the Triton residual add bits)  ok
+tp 4: M=   8 N= 5120 K/tp= 1536 live=   3: 82 int32 kernels, rank sums folded = one GPU (exact sums, the Triton residual add bits)  ok
+tp 2: M= 384 N= 5120 K/tp= 8704 live= 361: 82 int32 kernels, rank sums folded = one GPU (exact sums, the Triton residual add bits)  ok
+tp 4: M= 384 N= 5120 K/tp= 4352 live= 361: 75 int32 kernels, rank sums folded = one GPU (exact sums, the Triton residual add bits)  ok
+all ok

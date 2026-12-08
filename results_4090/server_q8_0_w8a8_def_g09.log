@@ -1,0 +1,38 @@
+[21:29:20] StartLux-Prism: StartLux-Decision-v1.1-4B-AutoThink-Q8_0.gguf (v1.1 AutoThink) as int8 on NVIDIA GeForce RTX 4090 (sm_89, 24 GiB)
+[21:29:20] reading the model file (4.5 GB)
+[21:29:25] weights to the GPU (bf16): 8/32 layers
+[21:29:25] weights to the GPU (bf16): 16/32 layers
+[21:29:25] weights to the GPU (bf16): 24/32 layers
+[21:29:25] weights to the GPU (bf16): 32/32 layers (0.7 s)
+[21:29:25] int8 activation ranges: computing them (the first start with this file: a bf16 forward of the calibration requests)
+[21:29:26] calibration requests: 5/17
+[21:29:26] calibration requests: 9/17
+[21:29:26] calibration requests: 13/17
+[21:29:27] calibration requests: 17/17 (0.6 s)
+[21:29:27] int8 activation ranges: saved in /root/.cache/startlux-prism/calib/StartLux-Decision-v1.1-4B-AutoThink-Q8_0-4482402752-v1.pt for the next starts
+[21:29:27] int8 weights (SmoothQuant): 8/32 layers
+[21:29:27] int8 weights (SmoothQuant): 16/32 layers
+[21:29:28] int8 weights (SmoothQuant): 24/32 layers
+[21:29:28] int8 weights (SmoothQuant): 32/32 layers (1.5 s)
+[21:29:32] buffers: batches up to 8,192 tokens, prefix cache 64 entries, 16 thoughts at once; GPU memory 14.3 of 23.5 GiB in use (12.6 s so far)
+[21:29:36] CUDA graphs (a first start also compiles the Triton kernels): 7/28 batch shapes
+[21:29:37] CUDA graphs (a first start also compiles the Triton kernels): 14/28 batch shapes
+[21:29:41] CUDA graphs (a first start also compiles the Triton kernels): 21/28 batch shapes
+[21:29:45] CUDA graphs (a first start also compiles the Triton kernels): 28/28 batch shapes (12.8 s)
+[21:29:49] decode graphs (thoughts): 2/5 batch sizes
+[21:29:49] decode graphs (thoughts): 3/5 batch sizes
+[21:29:49] decode graphs (thoughts): 4/5 batch sizes
+[21:29:49] decode graphs (thoughts): 5/5 batch sizes (3.2 s)
+loaded in 12.6 s, graphs recorded in 17.1 s; max 8192 tokens per batch; GPU memory 15.0 of 23.5 GiB in use
+Ready: http://127.0.0.1:8094/v1/systemone (int8), started in 30.5 s
+  POST http://127.0.0.1:8094/v1/systemone   decisions (the TypeSafe System One API)
+  GET  http://127.0.0.1:8094/health         status and limits
+  GET  http://127.0.0.1:8094/v1/models      the model served
+  AutoThink: think_mode "auto" unless a request sets "think_mode" ("never", "auto" or "always"); "return_details": true adds the thought's details
+Try it:
+  curl -s http://127.0.0.1:8094/v1/systemone -H 'Content-Type: application/json' -d '{
+    "state": {"ticket": "I was charged twice for order #4411 and the app still shows it as unpaid."},
+    "questions": {
+      "team": {"type": "choice", "instructions": "Which team should handle this ticket?",
+               "criteria": {"billing": "Payments and refunds", "shipping": "Delivery", "technical": "App and login"}},
+      "urgent": {"type": "noul", "instructions": "Should this ticket be answered today?"}}}'
