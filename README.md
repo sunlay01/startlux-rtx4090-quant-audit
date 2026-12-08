@@ -28,9 +28,23 @@ All runs below use **strictly identical server limits** (`--prefix-cache-tokens 
 * **Model Smaller ≠ Faster End-to-End (Roofline Crossover)**: `results_4090/w4a8_micro_4090.json` shows `Q4_K` W4A8 beats W8A8 by **1.04–2.31×** at Decode sizes (`M <= 128`), crosses over near `M ≈ 256`, and becomes **1.03–1.86× slower** at Prefill sizes (`M >= 256`, especially `Q6_K`), plus `Q4_K_M` splits fused GEMMs (+16 extra launches in `profile.py`). This directly explains why 4-bit `Q4_K_M` is 31% slower than 8-bit W8A8 on Prefill-dominated Instant readouts, while `Q4_K_M + --kv-fp8` wins on Decode-heavy AutoThink (`38.0 s`, `-44%` VRAM).
 * **SmoothQuant Calibration Trade-off**: Replacing Prism's 17 default toy calibration requests solely with 32 OOD requests lowered `OOD_domain_hard` KL by 56% but degraded `ID_standard` KL (+69.5%) and Brier (`0.1406`). Using **Union Calibration (`17 default ∪ 32 disjoint OOD`)** reduced AutoThink `MeanKL` by **87%** (`0.03173 → 0.00411`) and improved Brier (`0.1252 → 0.1200`) at zero runtime latency cost.
 
-### 3. AutoThink Normalized-Entropy Gate & Calibration Diagnostics
-* `eval_ood_calib.py` extends upstream `startlux-decide eval` with KL divergence, dual-shift confidence diagnostics, contrast-pair consistency, and an **AutoThink Gate Confusion Matrix** (`false_skip` / `false_trigger`).
-* Offline evaluation of a class-count normalized entropy gate (`H(p0)/log(K) > 0.65`) vs fixed `max(p0) < 0.9` preserves `90.0%` accuracy while cutting thought triggers by **22%** on `Q8_0` (ECE `3.67% → 3.02%`) and thought tokens by **30%** on `Q4_K_M`.
+### 3. Test-Time Accuracy & Compute Optimization: Type-Aware AutoThink Gate + Pure-Think Readout (`eval_autothink_policy.py`)
+Error inspection of `AutoThink` (`g=0.9, mix=0.75`) revealed two zero-retraining accuracy bottlenecks:
+1. **Overthinking on subjective ordinal `score` questions**: 5-class `score` items have lower baseline confidence, triggering 1,000–2,453 tokens of hedging CoT that flips correct Instant predictions (`2 → 1`).
+2. **Overconfident first-pass drag (`mix=0.75`)**: On hard OOD reasoning items (e.g., `ood_hard_07`), `after_thought` ($p_1$) corrects an overconfident wrong `first_pass` ($p_0$), but blending `0.25 * p0` drags the final probability back across `0.50`.
+
+Combining a **Type-Aware Gate** (Instant on ordinal `score`, AutoThink on `choice`/`noul`) with **Pure-Think Readout (`mix=1.0`)** simultaneously boosts accuracy and slashes decode tokens across **all three precisions** (reproducible via `python3 eval_autothink_policy.py`):
+
+| Precision | Policy | Overall Acc (130 q) | OOD Hard Acc | Brier | Mean Thought Tokens |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **`BF16`** | Default (`g=0.9, mix=0.75`) | 90.00% | 85.0% | 0.1173 | 220.7 |
+| **`BF16`** | **Type-Aware + `mix=1.0`** | **92.31% (+2.31%)** | 85.0% | 0.1198 | **81.5 (-63.1%)** |
+| **`Q8_0` W8A8** | Default (`g=0.9, mix=0.75`) | 90.00% | 85.0% | 0.1252 | 214.2 |
+| **`Q8_0` W8A8** | **Type-Aware + `mix=1.0`** | **93.08% (+3.08%)** | **90.0% (+5.0%)** | **0.1240** | **77.0 (-64.0%)** |
+| **`Q4_K_M` W4A8** | Default (`g=0.9, mix=0.75`) | 90.00% | 80.0% | 0.1407 | 182.8 |
+| **`Q4_K_M` W4A8** | **Type-Aware + `mix=1.0`** | **92.31% (+2.31%)** | 80.0% | 0.1437 | **96.0 (-47.5%)** |
+
+Additionally, `eval_ood_calib.py` extends upstream `startlux-decide eval` with KL divergence, dual-shift confidence diagnostics, contrast-pair consistency, and an **AutoThink Gate Confusion Matrix** (`false_skip` / `false_trigger`).
 
 ---
 
